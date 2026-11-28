@@ -1,14 +1,102 @@
 {
-  "generatedAt": "2026-11-28T07:54:49+00:00",
+  "generatedAt": "2026-11-28T16:55:25+00:00",
   "timezone": "Asia/Seoul",
-  "weather": {},
+  "weather": {
+    "Daejeon": {
+      "city": "Daejeon",
+      "temperatureC": 2.3,
+      "windKmh": 14.5,
+      "weatherCode": 0,
+      "observedLocal": "2026-11-29T01:45",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Seoul": {
+      "city": "Seoul",
+      "temperatureC": -0.4,
+      "windKmh": 9.8,
+      "weatherCode": 0,
+      "observedLocal": "2026-11-29T01:45",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Busan": {
+      "city": "Busan",
+      "temperatureC": 4.0,
+      "windKmh": 14.5,
+      "weatherCode": 0,
+      "observedLocal": "2026-11-29T01:45",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Incheon": {
+      "city": "Incheon",
+      "temperatureC": 0.3,
+      "windKmh": 24.7,
+      "weatherCode": 0,
+      "observedLocal": "2026-11-29T01:45",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Daegu": {
+      "city": "Daegu",
+      "temperatureC": 3.1,
+      "windKmh": 9.9,
+      "weatherCode": 1,
+      "observedLocal": "2026-11-29T01:45",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    }
+  },
   "news": [
+    {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T16:45:30+00:00"
+    },
+    {
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T16:18:58+00:00"
+    },
     {
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-11-28T07:55:18+00:00"
+      "publishedAt": "2026-11-28T16:01:09+00:00"
+    },
+    {
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T14:10:01+00:00"
+    },
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:35:34+00:00"
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T10:34:58+00:00"
+    },
+    {
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-11-28T07:31:14+00:00"
     },
     {
       "title": "Eight killed in Peruvian military helicopter crash",
@@ -32,7 +120,7 @@
       "publishedAt": "2026-11-28T01:30:50+00:00"
     },
     {
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
@@ -44,48 +132,6 @@
       "source": "BBC News",
       "category": "Technology",
       "publishedAt": "2026-11-28T01:00:00+00:00"
-    },
-    {
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-28T00:56:55+00:00"
-    },
-    {
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-28T00:50:11+00:00"
-    },
-    {
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-28T00:05:17+00:00"
-    },
-    {
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-27T23:02:35+00:00"
-    },
-    {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-27T21:55:53+00:00"
-    },
-    {
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-11-27T20:06:31+00:00"
     }
   ]
 }
