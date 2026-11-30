@@ -3,9 +3,9 @@
   "label": "지안",
   "specialty": "검증·리서치",
   "mission": "주어진 출처와 날짜를 보존하고 근거가 없는 주장을 지적",
-  "checkedAt": "2026-11-29T03:53:25.719062+00:00",
-  "runId": "46222354480",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46222354480",
+  "checkedAt": "2026-11-30T04:26:24.972663+00:00",
+  "runId": "46353247206",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46353247206",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 파일만 조회한 스냅샷 기준 시각은 **2026-11-29T03:53:25.719062+00:00 UTC**입니다. Suno·BIGO 계정이나 기기 파일시스템에는 접근하지 않았습니다.\n- 공개 카탈로그와 승인된 스토리는 각각 **0건**입니다. 서버에서 휴대폰 라이브러리 트랙과 Suno 비공개 곡은 접근할 수 없고, BIGO 실제 청취자 오디오는 검증되지 않았으며, 에이전시 정산 기록은 연결되지 않았습니다. MARU 2025 원본 소스도 찾지 못했습니다.\n- 기존 7개 역할 감사는 **2026-11-29T01:25:24.302Z**에 7/7 통과로 기록돼 있습니다. 전문가 에이전시 자료는 **2026-11-28T07:40:30.384532+00:00** 생성, 사례 11건·모델 보고서 0건으로 기록돼 있습니다.\n- 공개 검사에서 소스 조회와 `mobile-hub/agents.html`, `mobile-hub/agency.html`의 존재 확인은 통과했습니다. 이는 파일 존재 확인이지 기능 검증은 아닙니다.\n\n## 담당자 판단\n현재 자료로는 검토 대상 파일 일부의 존재와 위에 기록된 검사 결과만 확인할 수 있습니다. 곡 저작권·비공개 곡, BIGO 송출, 실제 정산, Android 실기기 동작의 성공 여부를 뒷받침하는 근거는 없습니다. 기존 감사 결과와 에이전시 자료도 제공된 기록으로만 확인되며, 이번에 독립적으로 재검증된 결과는 아닙니다.\n\n## 미해결 사항\n- 공개 카탈로그·승인 스토리가 0건인 이유와 실제 대상·승인 상태\n- Suno 곡의 접근 가능 여부 및 권리·공개 상태\n- BIGO 청취자에게 오디오가 실제 송출되는지 여부\n- 에이전시의 실제 정산 내역\n- Android 실기기 테스트 결과\n- MARU 2025 원본 소스의 위치 또는 부재 확인\n\n## 다음 실제 작업\n관련 담당자가 권한을 갖춘 환경에서 카탈로그·스토리와 승인 기록을 대조하고, Suno/BIGO 상태 및 정산 증빙을 각각 확보해야 합니다. Android 실기기 테스트와 MARU 2025 원본 소스 확인도 별도로 수행한 뒤, 날짜가 포함된 증거를 남겨야 합니다.\n\n## 승인 필요 여부\n**필요합니다.** 계정·비공개 곡·정산 자료에 접근하거나 실제 송출·실기기 테스트를 진행하려면 해당 계정·기기와 자료에 대한 담당자의 접근 및 작업 승인이 선행돼야 합니다. 현재 JSON에는 그러한 승인이 확인되지 않습니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
