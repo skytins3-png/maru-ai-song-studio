@@ -1,12 +1,12 @@
 {
-  "caseId": "security-defender-20261129",
+  "caseId": "security-defender-20261130",
   "agentId": "security-defender",
   "agentName": "도윤",
   "caseTitle": "보안 허용 화면 점검",
   "mission": "공개 사연과 요청 페이지 존재와 민감 정보 미수집 확인",
-  "checkedAt": "2026-11-29T07:18:06.272772+00:00",
-  "runId": "46237339903",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46237339903",
+  "checkedAt": "2026-11-30T08:08:43.092131+00:00",
+  "runId": "46379154447",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46379154447",
   "automationType": "repository_evidence_audit",
   "reportStatus": "checks_passed",
   "checks": [
