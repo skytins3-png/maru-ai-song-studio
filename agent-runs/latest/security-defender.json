@@ -3,9 +3,9 @@
   "label": "도윤",
   "specialty": "보안·방어",
   "mission": "위험한 공개 업로드와 외부 앱 비밀정보 접근 여부 점검",
-  "checkedAt": "2026-12-01T12:00:53.341865+00:00",
-  "runId": "46641890156",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46641890156",
+  "checkedAt": "2026-12-02T18:24:53.758008+00:00",
+  "runId": "46939700882",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46939700882",
   "execution": "evidence_checks_performed",
   "checks": [
     {

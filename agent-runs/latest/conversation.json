@@ -3,9 +3,9 @@
   "label": "윤솔",
   "specialty": "방송 진행·대화",
   "mission": "청취자 사연 대본을 원어민 자연어로 검토하되 허가 없는 개인 데이터를 쓰지 않음",
-  "checkedAt": "2026-12-01T12:00:53.341865+00:00",
-  "runId": "46641890156",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46641890156",
+  "checkedAt": "2026-12-02T18:24:53.758008+00:00",
+  "runId": "46939700882",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/46939700882",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n제공된 JSON에 따르면 공개 카탈로그와 승인된 사연은 각각 0건입니다. `music-share/stories.html` 및 `music-share/requests.html` 파일은 존재하지만, 파일 내용이나 검토할 사연 대본은 근거에 포함되지 않았습니다. 기존 7개 역할 점검은 7/7 통과로 기록되어 있으나, 확인 시각은 2026-12-02 16:16 UTC입니다. BIGO 실제 청취 송출, 정산 기록, Suno 비공개 곡, Android 실기기는 확인되지 않았습니다.\n\n## 담당자 판단\n검토할 사연 원문이 없어 원어민 자연어 검토나 방송용 대본 평가를 할 수 없습니다. 기존 점검 결과는 이번 사연의 승인이나 실제 송출·정산을 입증하지 않습니다.\n\n## 미해결 사항\n승인된 사연 및 대본의 존재 여부와 내용이 확인되지 않았습니다. BIGO 송출·정산, Suno 비공개 곡, 실기기 동작도 미확인입니다.\n\n## 다음 실제 작업\n청취자 동의를 확인한 사연 원문을 제공받은 뒤, 개인정보를 불필요하게 노출하지 않도록 검토하고 방송 진행에 자연스럽게 다듬습니다. 송출·정산·비공개 곡·실기기 상태는 각 실제 시스템이나 기기에서 별도로 확인해야 합니다.\n\n## 승인 필요 여부\n이 근거만으로 작성한 보고서에는 추가 승인이 필요하지 않습니다. 사연 원문 사용·개인정보 처리나 계정·기기 접근에는 적절한 동의와 권한이 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
