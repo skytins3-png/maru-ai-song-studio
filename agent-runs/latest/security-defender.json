@@ -3,9 +3,9 @@
   "label": "도윤",
   "specialty": "보안·방어",
   "mission": "위험한 공개 업로드와 외부 앱 비밀정보 접근 여부 점검",
-  "checkedAt": "2026-12-03T22:14:51.727524+00:00",
-  "runId": "47215246376",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47215246376",
+  "checkedAt": "2026-12-04T11:38:25.054924+00:00",
+  "runId": "47326974816",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47326974816",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 근거는 2026-12-04 11:38:25 UTC 시점의 공개 소스 파일 검사 결과뿐이며, Suno·BIGO 계정이나 기기 파일시스템에는 접근하지 않았습니다.\n- 공개 카탈로그 항목은 0개, 승인된 스토리는 0개입니다. `music-share/requests.html`과 `music-share/stories.html`의 존재만 확인됐습니다.\n- 서버에서 휴대폰 라이브러리 및 Suno 비공개 곡을 확인할 수 없고, BIGO 실제 청취 오디오와 에이전시 정산 기록도 확인되지 않았습니다.\n- 기존 7개 역할 감사는 7/7 통과로 기록되어 있으나, 마지막 확인은 2026-12-03입니다.\n\n## 담당자 판단\n- 위험한 공개 업로드가 발생했는지, 외부 앱의 비밀정보에 접근하는 경로가 있는지는 이 자료만으로 판단할 수 없습니다. 대상 파일의 존재나 과거 감사 통과만으로 안전성이 입증되지는 않습니다.\n- 공개 카탈로그와 승인된 스토리가 없다는 사실은 현재 공개 게시가 없다는 증거와 동일하지 않습니다.\n\n## 미해결 사항\n- 업로드·게시 처리의 승인 및 개인정보 보호 동작, 외부 앱 비밀정보 접근 여부는 확인되지 않았습니다.\n- 비공개 곡, 실제 BIGO 송출·청취, 정산, Android 실기기 동작은 검증되지 않았습니다.\n\n## 다음 실제 작업\n- 공개 업로드 경로와 외부 앱 자격증명 접근 코드를 소스에서 검토하고, 승인·비공개 처리와 비밀정보 노출 방지 여부를 확인해야 합니다.\n- 필요한 경우 권한이 있는 계정 및 Android 실기기에서 별도로 검증하고, 결과와 증거를 기록해야 합니다.\n\n## 승인 필요 여부\n- 현재 공개 게시나 계정·기기 검증을 수행했다는 근거는 없습니다. 공개 업로드 또는 외부 계정·기기 접근을 실제로 진행하기 전에는 권한과 담당자 승인을 확인해야 합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
