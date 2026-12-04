@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-04T13:54:22+00:00",
+  "generatedAt": "2026-12-04T23:17:47+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 2.6,
-      "windKmh": 7.2,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-04T22:45",
+      "temperatureC": 4.3,
+      "windKmh": 5.5,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-05T08:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.4,
-      "windKmh": 3.3,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-04T22:45",
+      "temperatureC": 3.6,
+      "windKmh": 7.0,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-05T08:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 9.0,
-      "windKmh": 5.5,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-04T22:45",
+      "temperatureC": 8.0,
+      "windKmh": 3.8,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-05T08:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 5.2,
-      "windKmh": 8.1,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-04T22:45",
+      "temperatureC": 4.5,
+      "windKmh": 14.0,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-05T08:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 6.6,
-      "windKmh": 4.7,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-04T22:45",
+      "temperatureC": 5.2,
+      "windKmh": 3.4,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-05T08:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "More infant remains recovered at former mother-and-babies home",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T13:37:02+00:00"
+      "publishedAt": "2026-12-04T22:26:29+00:00"
     },
     {
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T13:27:11+00:00"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T13:17:20+00:00"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T12:41:08+00:00"
+      "publishedAt": "2026-12-04T21:55:57+00:00"
     },
     {
       "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
       "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T12:00:42+00:00"
+      "publishedAt": "2026-12-04T21:32:30+00:00"
     },
     {
-      "title": "Game companies told to do more to protect children from loot boxes",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T21:14:42+00:00"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T21:13:36+00:00"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T21:00:52+00:00"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T20:54:46+00:00"
+    },
+    {
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T20:03:12+00:00"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T19:02:19+00:00"
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-04T18:34:47+00:00"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-04T10:31:29+00:00"
+      "publishedAt": "2026-12-04T18:26:00+00:00"
     },
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T10:09:32+00:00"
-    },
-    {
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T09:59:28+00:00"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T09:35:40+00:00"
-    },
-    {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T05:10:30+00:00"
-    },
-    {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T04:38:48+00:00"
-    },
-    {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T04:22:31+00:00"
+      "publishedAt": "2026-12-04T18:19:52+00:00"
     }
   ]
 }
