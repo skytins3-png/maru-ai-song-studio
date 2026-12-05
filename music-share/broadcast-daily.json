@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-04T23:17:47+00:00",
+  "generatedAt": "2026-12-05T07:54:18+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 4.3,
-      "windKmh": 5.5,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-05T08:15",
+      "temperatureC": 9.4,
+      "windKmh": 12.3,
+      "weatherCode": 63,
+      "observedLocal": "2026-12-05T16:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 3.6,
-      "windKmh": 7.0,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-05T08:15",
+      "temperatureC": 8.3,
+      "windKmh": 11.5,
+      "weatherCode": 63,
+      "observedLocal": "2026-12-05T16:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 8.0,
-      "windKmh": 3.8,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-05T08:15",
+      "temperatureC": 10.9,
+      "windKmh": 7.2,
+      "weatherCode": 65,
+      "observedLocal": "2026-12-05T16:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 4.5,
-      "windKmh": 14.0,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-05T08:15",
+      "temperatureC": 8.3,
+      "windKmh": 28.0,
+      "weatherCode": 63,
+      "observedLocal": "2026-12-05T16:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 5.2,
-      "windKmh": 3.4,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-05T08:15",
+      "temperatureC": 8.0,
+      "windKmh": 8.2,
+      "weatherCode": 63,
+      "observedLocal": "2026-12-05T16:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-05T07:48:33+00:00"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T06:57:02+00:00"
+    },
+    {
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T06:56:25+00:00"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T05:25:10+00:00"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T03:57:42+00:00"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T22:26:29+00:00"
+      "publishedAt": "2026-12-05T03:48:08+00:00"
     },
     {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T21:55:57+00:00"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T21:32:30+00:00"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T21:14:42+00:00"
+      "publishedAt": "2026-12-05T03:44:06+00:00"
     },
     {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T21:13:36+00:00"
+      "publishedAt": "2026-12-05T02:34:15+00:00"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T02:08:26+00:00"
     },
     {
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T21:00:52+00:00"
+      "publishedAt": "2026-12-05T02:00:24+00:00"
     },
     {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-04T20:54:46+00:00"
-    },
-    {
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T20:03:12+00:00"
-    },
-    {
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T19:02:19+00:00"
-    },
-    {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T18:34:47+00:00"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T18:26:00+00:00"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-04T18:19:52+00:00"
+      "publishedAt": "2026-12-05T01:42:21+00:00"
     }
   ]
 }
