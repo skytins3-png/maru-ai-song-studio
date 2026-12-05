@@ -3,9 +3,9 @@
   "label": "채린",
   "specialty": "작사",
   "mission": "공개된 가사 및 제작 내역을 근거로 언어별 검토 계획 작성",
-  "checkedAt": "2026-12-04T11:38:25.054924+00:00",
-  "runId": "47326974816",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47326974816",
+  "checkedAt": "2026-12-05T04:38:30.076520+00:00",
+  "runId": "47479702933",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47479702933",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 카탈로그 0건, 승인된 스토리 0건입니다. 제공된 자료에는 실제 가사나 제작 내역이 없습니다.\n- 공개 소스 파일만 확인했으며 Suno 비공개 곡·계정, BIGO 실제 청취 송출, 정산 기록, 기기 파일에는 접근하지 않았습니다.\n- 기존 7개 역할 점검은 7/7 통과했지만, 이것만으로 개별 가사나 언어별 품질을 확인할 수는 없습니다.\n\n## 담당자 판단\n현재는 검토할 가사가 없어 언어별 표현·운율·의미를 판정할 수 없습니다. 대상 가사가 확보되면 원문과 언어별 버전을 대조해 의미 보존, 자연스러운 어휘와 문법, 운율·발음의 적합성, 문화적 맥락을 검토하는 것이 적절합니다. 번역문만이 아니라 원문과 제작 맥락도 함께 확인해야 합니다.\n\n## 미해결 사항\n- 검토 대상 가사, 대상 언어, 곡의 주제와 의도, 제작 버전이 제공되지 않았습니다.\n- 공개·사용 승인이 확인된 스토리나 카탈로그가 없습니다.\n- 비공개 곡, 실제 송출, 정산, Android 실기기 동작은 확인되지 않았습니다.\n\n## 다음 실제 작업\n승인된 원문 가사와 제작 내역, 대상 언어 및 사용 목적을 확보한 뒤 언어별 검토표를 작성합니다. 각 언어의 의미·표현·운율·발음·문화적 적합성을 원문과 대조하고, 수정 제안과 근거를 기록합니다. 공개 전에는 필요한 권리와 승인 상태를 별도로 확인합니다.\n\n## 승인 필요 여부\n**필요합니다.** 검토 대상 원문과 사용 목적을 제공받고, 해당 자료의 검토 및 활용 권한을 확인해야 합니다. 현재 근거만으로는 가사 검토 완료나 공개·사용 승인을 주장할 수 없습니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }

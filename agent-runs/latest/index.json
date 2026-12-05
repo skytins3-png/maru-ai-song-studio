@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:38:25.054924+00:00",
-  "runId": "47326974816",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47326974816",
+  "generatedAt": "2026-12-05T04:38:30.076520+00:00",
+  "runId": "47479702933",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47479702933",
   "totalRoles": 18,
   "modelReports": 3,
   "status": "partial_or_unconnected",
@@ -137,7 +137,7 @@
       "name": "채린",
       "mission": "공개된 가사 및 제작 내역을 근거로 언어별 검토 계획 작성",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "model_report_generated",
+      "modelStatus": "not_scheduled_quota",
       "checks": 3,
       "total": 3,
       "reportPath": "lyricist.json"
@@ -147,7 +147,7 @@
       "name": "민결",
       "mission": "Suno 보컬 재사용 승인 및 녹음된 목소리의 사용권 근거 점검",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "model_report_generated",
+      "modelStatus": "not_scheduled_quota",
       "checks": 3,
       "total": 4,
       "reportPath": "rights-officer.json"
@@ -157,7 +157,7 @@
       "name": "도윤",
       "mission": "위험한 공개 업로드와 외부 앱 비밀정보 접근 여부 점검",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "model_report_generated",
+      "modelStatus": "not_scheduled_quota",
       "checks": 3,
       "total": 3,
       "reportPath": "security-defender.json"
@@ -167,7 +167,7 @@
       "name": "태경",
       "mission": "실제 오류 로그가 있을 때만 장애 대응 기록 제시",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "not_scheduled_quota",
+      "modelStatus": "model_report_generated",
       "checks": 3,
       "total": 4,
       "reportPath": "incident-responder.json"
@@ -177,7 +177,7 @@
       "name": "지안",
       "mission": "주어진 출처와 날짜를 보존하고 근거가 없는 주장을 지적",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "not_scheduled_quota",
+      "modelStatus": "model_report_generated",
       "checks": 3,
       "total": 3,
       "reportPath": "research-qa.json"
@@ -187,7 +187,7 @@
       "name": "MARU 에이전시",
       "mission": "공개 음원·승인 사연과 실제 정산 증빙을 구분, 수익·수수료 미확인을 명시",
       "checkStatus": "evidence_checks_performed",
-      "modelStatus": "not_scheduled_quota",
+      "modelStatus": "model_report_generated",
       "checks": 3,
       "total": 4,
       "reportPath": "agency-operations.json"
