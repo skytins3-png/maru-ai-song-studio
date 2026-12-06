@@ -1,67 +1,130 @@
 {
-  "generatedAt": "2026-12-06T01:44:07+00:00",
+  "generatedAt": "2026-12-06T13:35:09+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 13.3,
-      "windKmh": 12.6,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-06T10:30",
+      "temperatureC": 12.7,
+      "windKmh": 13.1,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-06T22:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 9.3,
-      "windKmh": 11.1,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-06T10:30",
+      "temperatureC": 9.8,
+      "windKmh": 11.2,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-06T22:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 15.7,
-      "windKmh": 11.0,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-06T10:30",
+      "temperatureC": 15.0,
+      "windKmh": 10.1,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-06T22:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 9.5,
-      "windKmh": 21.0,
+      "temperatureC": 9.8,
+      "windKmh": 18.3,
       "weatherCode": 3,
-      "observedLocal": "2026-12-06T10:30",
+      "observedLocal": "2026-12-06T22:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 13.5,
-      "windKmh": 11.3,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-06T10:30",
+      "temperatureC": 13.2,
+      "windKmh": 6.6,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-06T22:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T13:24:41+00:00"
+    },
+    {
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T13:04:25+00:00"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T12:17:02+00:00"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T12:09:52+00:00"
+    },
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T10:51:18+00:00"
+    },
+    {
       "title": "Hits, misses and hidden gems - the games that made 2026",
       "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-06T00:37:46+00:00"
+      "publishedAt": "2026-12-06T10:17:43+00:00"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T08:58:29+00:00"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-05T23:09:51+00:00"
+      "publishedAt": "2026-12-06T03:21:21+00:00"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T02:39:16+00:00"
+    },
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T01:04:36+00:00"
+    },
+    {
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-05T23:02:49+00:00"
     },
     {
       "title": "Watch: What we know about attack on Pakistan mine",
@@ -69,69 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-05T22:59:01+00:00"
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T21:48:29+00:00"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-05T20:56:26+00:00"
-    },
-    {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T20:46:13+00:00"
-    },
-    {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T20:16:36+00:00"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T19:04:15+00:00"
-    },
-    {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T18:55:01+00:00"
-    },
-    {
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T16:59:38+00:00"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T15:55:50+00:00"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-05T10:59:40+00:00"
     }
   ]
 }
