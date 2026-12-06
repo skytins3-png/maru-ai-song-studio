@@ -1,54 +1,117 @@
 {
-  "generatedAt": "2026-12-06T13:35:09+00:00",
+  "generatedAt": "2026-12-06T22:48:01+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 12.7,
-      "windKmh": 13.1,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-06T22:30",
+      "temperatureC": 12.8,
+      "windKmh": 17.9,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-07T07:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 9.8,
-      "windKmh": 11.2,
+      "temperatureC": 9.7,
+      "windKmh": 10.4,
       "weatherCode": 51,
-      "observedLocal": "2026-12-06T22:30",
+      "observedLocal": "2026-12-07T07:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 15.0,
-      "windKmh": 10.1,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-06T22:30",
+      "temperatureC": 15.1,
+      "windKmh": 11.6,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-07T07:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 9.8,
-      "windKmh": 18.3,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-06T22:30",
+      "temperatureC": 9.9,
+      "windKmh": 18.6,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-07T07:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 13.2,
-      "windKmh": 6.6,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-06T22:30",
+      "temperatureC": 12.9,
+      "windKmh": 9.8,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-07T07:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
+    {
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T21:27:27+00:00"
+    },
+    {
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T19:42:03+00:00"
+    },
+    {
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T18:53:33+00:00"
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T18:02:44+00:00"
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:18:09+00:00"
+    },
+    {
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:18:08+00:00"
+    },
+    {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T16:45:42+00:00"
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T16:45:33+00:00"
+    },
+    {
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T14:08:35+00:00"
+    },
     {
       "title": "Surfer dies in shark attack in eastern Australia",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
@@ -69,69 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-06T12:17:02+00:00"
-    },
-    {
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T12:09:52+00:00"
-    },
-    {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T10:51:18+00:00"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T10:17:43+00:00"
-    },
-    {
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T08:58:29+00:00"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T03:21:21+00:00"
-    },
-    {
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T02:39:16+00:00"
-    },
-    {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-06T01:04:36+00:00"
-    },
-    {
-      "title": "The Pakistani dramas winning fans in India – despite the divide",
-      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T23:02:49+00:00"
-    },
-    {
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-05T22:59:01+00:00"
     }
   ]
 }
