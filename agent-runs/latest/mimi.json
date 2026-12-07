@@ -3,9 +3,9 @@
   "label": "MIMI",
   "specialty": "방송 음향",
   "mission": "RADIO 음원 등록과 BIGO 실제 청취 송출 검증을 서로 구분해 분석",
-  "checkedAt": "2026-12-06T04:11:11.484939+00:00",
-  "runId": "47606923307",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47606923307",
+  "checkedAt": "2026-12-07T04:26:57.347119+00:00",
+  "runId": "47749313852",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47749313852",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준으로 `vocal-studio/radio-show.html`, `vocal-studio/mobile-suno.html` 파일이 존재합니다.\n- 공개 카탈로그 곡은 0개이며, 승인된 스토리는 0개입니다.\n- 점검표상 공개 소스 조회와 두 파일의 존재 확인은 통과했습니다. BIGO 시청자 실청취 증거는 제공되지 않아 실패했습니다.\n- Suno 비공개 곡, 휴대폰 라이브러리, BIGO 실제 청취 음원, 정산 기록에는 접근할 수 없었습니다.\n\n## 담당자 판단\n- RADIO 등록 관련 화면 파일이 있다는 사실만 확인됩니다. 실제 음원의 등록·승인·송출 여부는 확인되지 않았습니다.\n- BIGO 실제 청취 송출은 RADIO 등록과 별개의 검증 대상이며, 실청취 녹음이나 검증 로그가 없어 성공 여부를 판단할 수 없습니다.\n- 기존 7개 역할 점검은 7/7 통과했지만, 이것만으로 개별 음원의 RADIO 등록이나 BIGO 청취를 입증하지는 않습니다.\n\n## 미해결 사항\n- RADIO에 등록할 음원의 출처·권리·등록 상태와 승인 여부.\n- BIGO 송출 음원이 시청자에게 실제로 들렸는지 여부.\n- 비공개 Suno 곡 사용 여부, 실제 정산 내역, Android 실기기 동작 여부.\n\n## 다음 실제 작업\n- 권리와 사용 승인을 확인할 수 있는 음원 및 RADIO 등록 기록을 확보해 등록 상태를 별도로 확인합니다.\n- BIGO 테스트 송출 후 시청자 측 실청취 녹음 또는 검증 로그를 확보합니다.\n- 필요하다면 정산 자료와 Android 실기기 테스트 결과를 각각 별도 증거로 확인합니다.\n\n## 승인 필요 여부\n- 현재 근거만으로 음원 사용이나 RADIO 등록을 승인할 수 없습니다. 권리·사용 승인이 확인되기 전에는 등록을 승인하지 않는 것이 타당합니다.\n- BIGO 실제 청취 송출의 성공 판정도 증거 확보 전까지 보류해야 합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

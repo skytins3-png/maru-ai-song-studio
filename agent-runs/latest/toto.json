@@ -3,9 +3,9 @@
   "label": "TOTO",
   "specialty": "연동·자동화",
   "mission": "음원·사연·신청곡 데이터 흐름 및 실행 권한의 연결 상태를 분석",
-  "checkedAt": "2026-12-06T04:11:11.484939+00:00",
-  "runId": "47606923307",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47606923307",
+  "checkedAt": "2026-12-07T04:26:57.347119+00:00",
+  "runId": "47749313852",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47749313852",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 기준으로 `mobile-hub/agency.html`과 `music-share/requests.html`이 존재합니다. 공개 소스 조회와 두 파일의 존재 확인은 통과했습니다.\n- 공개 카탈로그와 승인된 사연은 각각 0건입니다. 기존 7개 역할 점검은 7/7 통과했으나, 마지막 확인 시각은 2026-12-06 01:47 UTC입니다.\n- 기존 Expert Agency 기록은 11건이며 모델 보고는 0건입니다.\n- 서버에서 휴대폰 라이브러리 및 비공개 Suno 곡에 접근할 수 없고, BIGO 실제 청취 송출은 검증되지 않았습니다. 정산 기록은 연결되지 않았으며 원본 MARU2025 소스는 발견되지 않았습니다.\n\n## 담당자 판단\n- 페이지 파일의 존재만으로 음원·사연·신청곡 데이터 흐름이나 실행 권한이 실제로 연결됐다고 볼 수 없습니다.\n- 현재 근거로는 승인된 콘텐츠를 대상으로 한 자동화 실행, 외부 송출, 정산까지의 연동을 확인할 수 없습니다. 기존 점검 결과도 현재 시점의 운영 상태를 보증하지 않습니다.\n\n## 미해결 사항\n- 신청곡과 사연의 저장·승인·전달 경로, 각 단계의 실행 주체와 권한이 확인되지 않았습니다.\n- Suno 곡 접근 가능 여부, BIGO 송출 여부, 실제 정산 처리 여부는 모두 미확인입니다.\n- 모바일 브라우저 테스트 파일은 존재하지만, 제공된 근거에는 테스트 실행 결과나 Android 실기기 검증이 없습니다.\n\n## 다음 실제 작업\n- 공개 소스에서 신청곡·사연의 입력부터 승인·전달까지의 연결 지점과 권한 검사를 확인합니다.\n- 승인된 테스트 데이터로 흐름을 검증하고, 각 단계의 결과와 오류 기록을 남깁니다.\n- 계정·기기 접근이 허용된 환경에서는 별도로 Suno 접근, BIGO 청취 송출, 정산 연동 및 Android 실기기 동작을 확인합니다.\n\n## 승인 필요 여부\n- 현재는 분석만 했으며 실제 데이터 처리나 외부 실행은 하지 않았습니다.\n- 공개 소스 점검에는 별도 승인이 필요하다는 근거가 없습니다. 실제 계정 접근, 송출, 정산 또는 운영 데이터 변경은 권한 있는 담당자의 승인과 접근 권한 확인이 필요합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }

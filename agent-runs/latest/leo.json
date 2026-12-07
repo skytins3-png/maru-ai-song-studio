@@ -3,9 +3,9 @@
   "label": "LEO",
   "specialty": "코드·품질",
   "mission": "현재 GitHub 자동 시험의 성공과 실제 휴대폰 작동을 구별하고 확인할 테스트를 제안",
-  "checkedAt": "2026-12-06T04:11:11.484939+00:00",
-  "runId": "47606923307",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47606923307",
+  "checkedAt": "2026-12-07T04:26:57.347119+00:00",
+  "runId": "47749313852",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47749313852",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 기준으로 확인했으며 Suno/BIGO 계정이나 휴대폰 파일에는 접근하지 않았습니다.\n- 공개 카탈로그와 승인된 스토리는 각각 0건입니다. 휴대폰 라이브러리 트랙, Suno 비공개 곡은 서버에서 확인할 수 없고, BIGO 실제 청취자 오디오와 정산 기록도 확인되지 않았습니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록돼 있습니다. 기존 전문 에이전시 기록은 11개 케이스, 모델 보고 0건입니다.\n- 현재 자동 검사 근거는 두 테스트 파일의 존재 확인뿐입니다. 실제 실행 결과나 Android 실기기 테스트 결과는 제시되지 않았습니다.\n\n## 담당자 판단\n자동 검사 성공 기록은 코드·테스트 점검의 근거일 뿐, 실제 휴대폰에서의 작동이나 Suno 곡 접근, BIGO 송출·청취, 정산 성공을 입증하지 않습니다. 따라서 현재 자료만으로는 실사용 성공 여부를 판단할 수 없습니다.\n\n## 미해결 사항\n- 두 브라우저 테스트의 실제 실행 결과 및 테스트 범위\n- Android 실기기에서의 로그인, 화면 동작, 오디오 재생·송출 여부\n- Suno 비공개 곡 접근 여부와 BIGO 실제 청취자 측 재생 여부\n- 실제 정산 기록 및 원본 MARU 2025 소스 확인 여부\n\n## 다음 실제 작업\n1. CI에서 두 테스트를 실행하고 로그와 검사 범위를 확인합니다.\n2. 승인된 계정과 테스트 콘텐츠로 Android 실기기에서 핵심 흐름을 검증하고 기기·OS·결과를 기록합니다.\n3. 필요하면 BIGO 청취자 측에서 오디오 수신을 별도로 확인하고, 정산은 연결된 기록으로 대조합니다.\n4. 각 결과를 자동 검사, 실기기 확인, 계정·정산 확인으로 구분해 증거와 함께 보고합니다.\n\n## 승인 필요 여부\n실제 계정·비공개 곡·BIGO 송출 및 청취자 확인·정산 기록·실기기 사용에는 적절한 계정 권한과 담당자 승인이 필요합니다. 현재 제공된 근거에는 해당 승인이나 접근이 확인되지 않습니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
