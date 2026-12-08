@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-07T08:21:25+00:00",
+  "generatedAt": "2026-12-08T02:07:36+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 13.4,
-      "windKmh": 12.4,
-      "weatherCode": 63,
-      "observedLocal": "2026-12-07T17:15",
+      "temperatureC": 8.3,
+      "windKmh": 7.2,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-08T11:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 8.8,
-      "windKmh": 13.3,
-      "weatherCode": 61,
-      "observedLocal": "2026-12-07T17:15",
+      "temperatureC": 7.2,
+      "windKmh": 6.6,
+      "weatherCode": 53,
+      "observedLocal": "2026-12-08T11:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 16.0,
-      "windKmh": 12.7,
-      "weatherCode": 61,
-      "observedLocal": "2026-12-07T17:15",
+      "temperatureC": 12.7,
+      "windKmh": 6.4,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-08T11:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 9.5,
-      "windKmh": 26.1,
-      "weatherCode": 61,
-      "observedLocal": "2026-12-07T17:15",
+      "temperatureC": 6.7,
+      "windKmh": 14.5,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-08T11:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 14.5,
-      "windKmh": 10.5,
-      "weatherCode": 55,
-      "observedLocal": "2026-12-07T17:15",
+      "temperatureC": 11.3,
+      "windKmh": 2.5,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-08T11:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-07T07:41:57+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-08T01:09:29+00:00"
     },
     {
-      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-07T07:39:15+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-07T22:30:14+00:00"
     },
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-07T07:27:16+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-07T22:30:03+00:00"
     },
     {
-      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T07:11:13+00:00"
+      "publishedAt": "2026-12-07T21:16:30+00:00"
     },
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T04:25:00+00:00"
+      "publishedAt": "2026-12-07T20:59:09+00:00"
     },
     {
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T01:32:32+00:00"
+      "publishedAt": "2026-12-07T20:04:54+00:00"
     },
     {
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "title": "Former South African football star found murdered in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T01:20:04+00:00"
+      "publishedAt": "2026-12-07T17:16:57+00:00"
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T00:45:21+00:00"
+      "publishedAt": "2026-12-07T17:08:23+00:00"
     },
     {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T00:28:13+00:00"
+      "publishedAt": "2026-12-07T15:21:07+00:00"
     },
     {
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-07T00:05:38+00:00"
+      "publishedAt": "2026-12-07T14:50:45+00:00"
     },
     {
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-06T22:51:59+00:00"
+      "publishedAt": "2026-12-07T13:43:25+00:00"
     },
     {
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-06T21:27:27+00:00"
+      "publishedAt": "2026-12-07T13:10:26+00:00"
     }
   ]
 }
