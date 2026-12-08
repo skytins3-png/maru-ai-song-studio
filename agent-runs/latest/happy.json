@@ -3,9 +3,9 @@
   "label": "HAPPY",
   "specialty": "청취자·사연",
   "mission": "승인받은 사연·신청곡 현황과 개인정보·동의를 확인",
-  "checkedAt": "2026-12-07T04:26:57.347119+00:00",
-  "runId": "47749313852",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/47749313852",
+  "checkedAt": "2026-12-08T08:27:54.170481+00:00",
+  "runId": "48019784364",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48019784364",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 기준으로 카탈로그 항목은 0건, 승인된 사연은 0건입니다.\n- `music-share/stories.html` 및 `music-share/requests.html` 파일이 존재하는지만 확인됐습니다. 실제 사연·신청곡 내용이나 승인 상태는 제공되지 않았습니다.\n- 기존 7개 역할 점검은 7/7 통과했지만, 개별 사연·신청곡의 승인이나 동의를 입증하지는 않습니다.\n- Suno 비공개 곡, BIGO 실제 청취 송출, 휴대폰 라이브러리 및 정산 기록은 확인할 수 없는 상태입니다.\n\n## 담당자 판단\n현재 근거만으로는 승인된 사연이나 신청곡이 있다고 판단할 수 없습니다. 개인정보 처리 동의, 사연 공개 동의, 곡 신청·방송 승인도 확인되지 않았으므로 공개·송출·처리 대상으로 간주하면 안 됩니다.\n\n## 미해결 사항\n- 사연 원문, 제출자, 개인정보 및 공개 동의 내역\n- 신청곡 목록, 신청자 동의 및 방송 가능 여부\n- 실제 청취 송출 여부와 관련 기록\n\n## 다음 실제 작업\n담당자가 승인된 내부 기록에서 사연·신청곡별 승인 상태와 개인정보·공개 동의를 대조해야 합니다. 확인 전에는 개인식별정보를 공유하거나 사연을 공개·방송하지 말고, 신청곡도 송출 대상으로 확정하지 않아야 합니다.\n\n## 승인 필요 여부\n필요합니다. 사연 공개·개인정보 처리 및 신청곡 방송 전, 해당 항목별 유효한 동의와 담당자 승인을 확인해야 합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
