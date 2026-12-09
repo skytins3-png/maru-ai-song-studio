@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-08T15:33:36+00:00",
+  "generatedAt": "2026-12-09T01:52:41+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 7.4,
-      "windKmh": 7.7,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-09T00:30",
+      "temperatureC": 6.2,
+      "windKmh": 19.5,
+      "weatherCode": 53,
+      "observedLocal": "2026-12-09T10:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 6.6,
-      "windKmh": 8.8,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-09T00:30",
+      "temperatureC": 4.8,
+      "windKmh": 9.9,
+      "weatherCode": 53,
+      "observedLocal": "2026-12-09T10:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 11.2,
-      "windKmh": 12.8,
+      "temperatureC": 9.6,
+      "windKmh": 15.0,
       "weatherCode": 3,
-      "observedLocal": "2026-12-09T00:30",
+      "observedLocal": "2026-12-09T10:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 5.9,
-      "windKmh": 15.1,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-09T00:30",
+      "temperatureC": 5.1,
+      "windKmh": 19.1,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-09T10:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 9.3,
-      "windKmh": 0.5,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-09T00:30",
+      "temperatureC": 7.3,
+      "windKmh": 7.6,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-09T10:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-09T01:50:21+00:00"
+    },
+    {
+      "title": "Anthropic restricts new Claude AI models over hacking fears",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-09T01:28:15+00:00"
+    },
+    {
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-09T00:00:08+00:00"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-08T23:21:10+00:00"
+    },
+    {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-08T23:10:52+00:00"
+    },
+    {
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-08T21:00:00+00:00"
+    },
+    {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-08T15:28:08+00:00"
+      "publishedAt": "2026-12-08T19:31:06+00:00"
     },
     {
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-08T15:16:32+00:00"
+      "publishedAt": "2026-12-08T19:15:56+00:00"
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-08T15:00:06+00:00"
+      "publishedAt": "2026-12-08T18:58:15+00:00"
     },
     {
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-08T12:34:08+00:00"
+      "publishedAt": "2026-12-08T17:47:05+00:00"
     },
     {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-08T12:18:11+00:00"
+      "publishedAt": "2026-12-08T17:18:43+00:00"
     },
     {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T11:35:44+00:00"
-    },
-    {
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T11:15:45+00:00"
-    },
-    {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T10:17:17+00:00"
-    },
-    {
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-08T09:59:39+00:00"
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T09:21:13+00:00"
-    },
-    {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T08:53:27+00:00"
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-08T08:09:19+00:00"
+      "publishedAt": "2026-12-08T17:14:28+00:00"
     }
   ]
 }
