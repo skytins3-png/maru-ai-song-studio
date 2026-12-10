@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-09T17:57:48+00:00",
+  "generatedAt": "2026-12-10T08:51:50+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 4.3,
-      "windKmh": 11.2,
-      "weatherCode": 53,
-      "observedLocal": "2026-12-10T02:45",
+      "temperatureC": 6.5,
+      "windKmh": 1.0,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-10T17:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.5,
-      "windKmh": 7.9,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-10T02:45",
+      "temperatureC": 4.2,
+      "windKmh": 6.0,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-10T17:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 9.2,
-      "windKmh": 9.8,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-10T02:45",
+      "temperatureC": 8.9,
+      "windKmh": 7.0,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-10T17:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 4.3,
-      "windKmh": 15.3,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-10T02:45",
+      "temperatureC": 4.0,
+      "windKmh": 12.9,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-10T17:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 5.5,
-      "windKmh": 4.5,
-      "weatherCode": 55,
-      "observedLocal": "2026-12-10T02:45",
+      "temperatureC": 6.8,
+      "windKmh": 5.2,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-10T17:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-09T17:57:17+00:00"
+      "publishedAt": "2026-12-10T08:18:07+00:00"
     },
     {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T17:56:54+00:00"
-    },
-    {
-      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T16:55:04+00:00"
+      "publishedAt": "2026-12-10T07:27:46+00:00"
     },
     {
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T16:15:16+00:00"
+      "publishedAt": "2026-12-10T05:49:20+00:00"
     },
     {
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T15:45:58+00:00"
+      "publishedAt": "2026-12-10T03:59:52+00:00"
     },
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T15:39:22+00:00"
+      "publishedAt": "2026-12-10T03:04:24+00:00"
     },
     {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T14:14:29+00:00"
+      "publishedAt": "2026-12-10T00:30:51+00:00"
     },
     {
-      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T13:41:24+00:00"
+      "publishedAt": "2026-12-10T00:28:17+00:00"
     },
     {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T13:09:45+00:00"
-    },
-    {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T13:08:04+00:00"
+      "publishedAt": "2026-12-10T00:27:23+00:00"
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T12:49:43+00:00"
+      "publishedAt": "2026-12-10T00:26:50+00:00"
     },
     {
-      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T12:16:54+00:00"
+      "publishedAt": "2026-12-09T23:09:13+00:00"
+    },
+    {
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-09T23:05:22+00:00"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-09T21:02:37+00:00"
     }
   ]
 }
