@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-10T08:51:50+00:00",
+  "generatedAt": "2026-12-11T05:55:00+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 6.5,
-      "windKmh": 1.0,
+      "temperatureC": 8.7,
+      "windKmh": 10.0,
       "weatherCode": 3,
-      "observedLocal": "2026-12-10T17:45",
+      "observedLocal": "2026-12-11T14:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.2,
-      "windKmh": 6.0,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-10T17:45",
+      "temperatureC": 6.7,
+      "windKmh": 5.4,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-11T14:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 8.9,
-      "windKmh": 7.0,
+      "temperatureC": 11.3,
+      "windKmh": 7.4,
       "weatherCode": 2,
-      "observedLocal": "2026-12-10T17:45",
+      "observedLocal": "2026-12-11T14:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 4.0,
-      "windKmh": 12.9,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-10T17:45",
+      "temperatureC": 5.9,
+      "windKmh": 10.8,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-11T14:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 6.8,
-      "windKmh": 5.2,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-10T17:45",
+      "temperatureC": 10.2,
+      "windKmh": 8.1,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-11T14:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-10T08:18:07+00:00"
+      "publishedAt": "2026-12-11T05:24:33+00:00"
     },
     {
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "title": "Africa's $10bn startup boom in question as firms close shop",
+      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T07:27:46+00:00"
+      "publishedAt": "2026-12-11T04:57:17+00:00"
     },
     {
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T05:49:20+00:00"
+      "publishedAt": "2026-12-11T04:44:15+00:00"
     },
     {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T03:59:52+00:00"
+      "publishedAt": "2026-12-11T04:22:31+00:00"
     },
     {
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T03:04:24+00:00"
+      "publishedAt": "2026-12-11T04:17:38+00:00"
     },
     {
-      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T00:30:51+00:00"
+      "publishedAt": "2026-12-11T03:11:04+00:00"
     },
     {
-      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T00:28:17+00:00"
+      "publishedAt": "2026-12-11T00:57:03+00:00"
     },
     {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T00:27:23+00:00"
+      "publishedAt": "2026-12-11T00:42:04+00:00"
     },
     {
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-10T00:26:50+00:00"
+      "publishedAt": "2026-12-11T00:12:22+00:00"
     },
     {
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-09T23:09:13+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-11T00:02:31+00:00"
     },
     {
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T23:05:22+00:00"
+      "publishedAt": "2026-12-10T23:43:05+00:00"
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-09T21:02:37+00:00"
+      "publishedAt": "2026-12-10T22:16:10+00:00"
     }
   ]
 }
