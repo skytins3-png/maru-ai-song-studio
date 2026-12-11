@@ -3,9 +3,9 @@
   "label": "TORI",
   "specialty": "보안 감사",
   "mission": "최소 권한·로그인·저작권 및 개인정보 공개 위험을 검토",
-  "checkedAt": "2026-12-10T11:27:31.405409+00:00",
-  "runId": "48535535998",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48535535998",
+  "checkedAt": "2026-12-11T12:13:33.366055+00:00",
+  "runId": "48780321364",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48780321364",
   "execution": "evidence_checks_performed",
   "checks": [
     {
