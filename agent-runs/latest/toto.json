@@ -3,9 +3,9 @@
   "label": "TOTO",
   "specialty": "연동·자동화",
   "mission": "음원·사연·신청곡 데이터 흐름 및 실행 권한의 연결 상태를 분석",
-  "checkedAt": "2026-12-11T12:13:33.366055+00:00",
-  "runId": "48780321364",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48780321364",
+  "checkedAt": "2026-12-12T12:25:38.148334+00:00",
+  "runId": "48973960989",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48973960989",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준으로 `mobile-hub/agency.html`과 `music-share/requests.html`의 존재만 확인됐습니다. 관련 페이지와 테스트 파일은 목록에 있지만, 실제 연결 동작은 검사 근거에 포함되지 않았습니다.\n- 공개 카탈로그와 승인된 사연은 각각 0건입니다. 휴대폰 음원 목록은 서버에서 접근 불가하고, Suno 비공개 곡·BIGO 실제 청취 송출·정산 기록은 확인되지 않았습니다.\n- 7개 역할 점검은 7/7 통과했으나 마지막 확인 시각은 10:36입니다. 전문가 에이전시 기록은 11건이며 모델 보고서는 0건입니다.\n\n## 담당자 판단\n현재 근거만으로 음원·사연·신청곡 데이터 흐름이나 실행 권한이 실제로 연결됐다고 판단할 수 없습니다. 확인된 것은 일부 소스 파일의 존재와 과거 점검 결과뿐입니다. 특히 카탈로그·승인 사연이 없어 데이터 입력 및 승인 흐름을 검증할 근거가 부족합니다.\n\n## 미해결 사항\n- 신청곡과 사연이 어디에 저장되고 어떻게 검토·승인·전달되는지\n- 담당자별 실행 권한과 실제 송출 전 승인 절차가 적절히 연결됐는지\n- Suno 곡의 접근·사용 권한, BIGO 청취 송출 여부, 실제 정산 내역\n- Android 실기기 동작 및 원본 MARU 2025 소스와의 관계\n\n## 다음 실제 작업\n1. 공개 소스에서 신청곡·사연의 입력, 저장, 승인, 전달 경로와 권한 검사를 추적합니다.\n2. 테스트로 각 경로의 승인·거부 동작을 확인하고, 결과를 최신 시각과 함께 기록합니다.\n3. 계정·기기·정산 자료가 필요한 항목은 해당 자료를 가진 담당자가 별도로 확인합니다.\n\n## 승인 필요 여부\n소스와 테스트의 읽기 전용 검토에는 별도 승인이 필요하다는 근거가 없습니다. 다만 실제 계정 연동, 곡 사용, 송출, 정산 확인 또는 운영 데이터 변경은 이 자료만으로 승인 여부를 판단할 수 없으므로 권한 있는 담당자의 승인과 접근 권한 확인이 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
