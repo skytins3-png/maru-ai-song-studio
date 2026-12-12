@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-12T01:34:41+00:00",
+  "generatedAt": "2026-12-12T19:43:13+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 2.1,
+      "temperatureC": 0.5,
       "windKmh": 5.5,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-12T10:30",
+      "weatherCode": 3,
+      "observedLocal": "2026-12-13T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 0.6,
-      "windKmh": 2.2,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-12T10:30",
+      "temperatureC": 0.2,
+      "windKmh": 3.5,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-13T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 6.6,
-      "windKmh": 7.6,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-12T10:30",
+      "temperatureC": 8.0,
+      "windKmh": 5.9,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-13T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 0.8,
-      "windKmh": 11.2,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-12T10:30",
+      "temperatureC": -0.6,
+      "windKmh": 10.6,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-13T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
       "temperatureC": 4.0,
-      "windKmh": 8.6,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-12T10:30",
+      "windKmh": 2.5,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-13T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T19:36:43+00:00"
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T19:03:04+00:00"
+    },
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T18:35:31+00:00"
+    },
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T18:15:40+00:00"
+    },
+    {
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T17:59:21+00:00"
+    },
+    {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-12T01:25:30+00:00"
+      "publishedAt": "2026-12-12T14:21:38+00:00"
     },
     {
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T01:00:00+00:00"
-    },
-    {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T00:28:04+00:00"
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-11T22:21:56+00:00"
+      "publishedAt": "2026-12-12T13:56:31+00:00"
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T12:44:39+00:00"
+    },
+    {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T11:33:13+00:00"
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T11:14:55+00:00"
+    },
+    {
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T07:42:08+00:00"
     },
     {
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-11T22:08:16+00:00"
-    },
-    {
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-11T21:49:15+00:00"
-    },
-    {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-11T20:56:01+00:00"
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-11T18:56:18+00:00"
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-11T17:03:26+00:00"
-    },
-    {
-      "title": "What to know about the new US ban on popular hemp products",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-11T16:54:17+00:00"
-    },
-    {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-11T16:43:48+00:00"
-    },
-    {
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-11T16:21:44+00:00"
+      "publishedAt": "2026-12-12T06:02:14+00:00"
     }
   ]
 }
