@@ -3,9 +3,9 @@
   "label": "NURI",
   "specialty": "모바일 배포·복구",
   "mission": "Android APK와 PWA 배포, 홈 설치, 구버전 원본과의 차이를 검토",
-  "checkedAt": "2026-12-12T12:25:38.148334+00:00",
-  "runId": "48973960989",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48973960989",
+  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
+  "runId": "49096746587",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
   "execution": "evidence_checks_performed",
   "checks": [
     {
