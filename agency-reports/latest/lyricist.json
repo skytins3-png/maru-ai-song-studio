@@ -1,12 +1,12 @@
 {
-  "caseId": "lyricist-20261212",
+  "caseId": "lyricist-20261213",
   "agentId": "lyricist",
   "agentName": "채린",
   "caseTitle": "가사 작업 자료 점검",
   "mission": "검토 대상 원본 자료 없는 경우 작업 보류",
-  "checkedAt": "2026-12-12T14:44:05.286474+00:00",
-  "runId": "48987108190",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48987108190",
+  "checkedAt": "2026-12-13T13:19:17.370723+00:00",
+  "runId": "49114525577",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49114525577",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [

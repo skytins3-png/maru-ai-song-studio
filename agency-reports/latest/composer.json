@@ -1,12 +1,12 @@
 {
-  "caseId": "composer-20261212",
+  "caseId": "composer-20261213",
   "agentId": "composer",
   "agentName": "라온",
   "caseTitle": "자작곡 공개 목록 점검",
   "mission": "공개 곡이 없는 경우 신규 완성곡을 꾸며내지 않음",
-  "checkedAt": "2026-12-12T14:44:05.286474+00:00",
-  "runId": "48987108190",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/48987108190",
+  "checkedAt": "2026-12-13T13:19:17.370723+00:00",
+  "runId": "49114525577",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49114525577",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [
