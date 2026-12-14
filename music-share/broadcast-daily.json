@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-14T03:48:40+00:00",
+  "generatedAt": "2026-12-14T20:58:20+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 7.5,
-      "windKmh": 16.9,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-14T12:45",
+      "temperatureC": 3.7,
+      "windKmh": 11.5,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-15T05:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 6.7,
-      "windKmh": 11.3,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-14T12:45",
+      "temperatureC": 3.4,
+      "windKmh": 9.2,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-15T05:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 8.4,
-      "windKmh": 16.9,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-14T12:45",
+      "temperatureC": 6.6,
+      "windKmh": 12.8,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-15T05:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 6.7,
-      "windKmh": 20.0,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-14T12:45",
+      "temperatureC": 3.0,
+      "windKmh": 15.2,
+      "weatherCode": 3,
+      "observedLocal": "2026-12-15T05:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 7.0,
-      "windKmh": 10.9,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-14T12:45",
+      "temperatureC": 3.9,
+      "windKmh": 4.0,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-15T05:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T01:45:17+00:00"
+      "publishedAt": "2026-12-14T19:37:42+00:00"
     },
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T01:18:38+00:00"
+      "publishedAt": "2026-12-14T19:35:45+00:00"
     },
     {
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
+      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T01:08:02+00:00"
+      "publishedAt": "2026-12-14T19:31:20+00:00"
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T23:34:11+00:00"
+      "publishedAt": "2026-12-14T18:16:02+00:00"
     },
     {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T20:59:41+00:00"
+      "publishedAt": "2026-12-14T18:07:22+00:00"
     },
     {
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T20:10:42+00:00"
+      "publishedAt": "2026-12-14T18:06:30+00:00"
     },
     {
-      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T19:22:18+00:00"
+      "publishedAt": "2026-12-14T17:55:28+00:00"
     },
     {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T19:02:42+00:00"
+      "publishedAt": "2026-12-14T17:53:53+00:00"
     },
     {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T18:45:13+00:00"
+      "publishedAt": "2026-12-14T17:53:10+00:00"
     },
     {
-      "title": "TV actor Lee Majors dies aged 87",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T16:43:12+00:00"
+      "publishedAt": "2026-12-14T17:17:00+00:00"
     },
     {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T11:33:40+00:00"
+      "publishedAt": "2026-12-14T16:23:19+00:00"
     },
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-13T10:38:08+00:00"
+      "publishedAt": "2026-12-14T16:03:02+00:00"
     }
   ]
 }
