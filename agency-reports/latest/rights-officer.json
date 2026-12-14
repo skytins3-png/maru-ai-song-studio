@@ -1,12 +1,12 @@
 {
-  "caseId": "rights-officer-20261213",
+  "caseId": "rights-officer-20261214",
   "agentId": "rights-officer",
   "agentName": "민결",
   "caseTitle": "저작권 검증 선행 점검",
   "mission": "공개 곡 목록의 권리 메타데이터 여부 확인",
-  "checkedAt": "2026-12-13T13:19:17.370723+00:00",
-  "runId": "49114525577",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49114525577",
+  "checkedAt": "2026-12-14T13:56:49.873682+00:00",
+  "runId": "49302778496",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49302778496",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [
