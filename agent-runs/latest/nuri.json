@@ -3,9 +3,9 @@
   "label": "NURI",
   "specialty": "모바일 배포·복구",
   "mission": "Android APK와 PWA 배포, 홈 설치, 구버전 원본과의 차이를 검토",
-  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
-  "runId": "49096746587",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
+  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
+  "runId": "49270089761",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준으로 `mobile-hub/index.html`, `mobile-hub/legacy.html` 및 관련 모바일·음악 페이지와 브라우저 테스트 파일이 존재합니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록되어 있습니다. 다만 이번 자료에는 해당 점검의 세부 결과나 APK/PWA 배포 검증 결과가 없습니다.\n- `MARU V5.13/V5.14` 원본은 확보되지 않았습니다. 공개 카탈로그와 승인된 스토리는 각각 0건입니다.\n\n## 담당자 판단\n- 현재 근거만으로는 APK 생성·배포, PWA 설치·복구, Android 실기기 동작을 확인할 수 없습니다. 파일 존재만으로 배포 가능 상태라고 판단할 수 없습니다.\n- 구버전 원본이 없어 현재 코드와 2025년 원본의 차이를 대조할 수 없습니다.\n\n## 미해결 사항\n- APK 빌드·서명·배포 상태와 PWA 매니페스트·서비스워커·홈 화면 설치 및 오프라인 동작 여부.\n- Android 기기에서의 설치·업데이트·복구 결과.\n- V5.13/V5.14 원본 및 버전별 변경 이력.\n\n## 다음 실제 작업\n- 승인된 원본과 현재 버전의 변경 이력을 확보해 차이를 검토합니다.\n- APK/PWA 빌드 산출물과 배포 기록을 확인하고, 승인된 Android 기기에서 설치·업데이트·복구를 검증합니다.\n- 검증 결과와 실패·복구 절차를 기록합니다.\n\n## 승인 필요 여부\n- 현재 공개 소스 검토에는 추가 승인이 필요하다는 근거가 없습니다.\n- 실제 배포·계정 접근·Android 실기기 테스트를 진행하려면 해당 권한과 테스트 대상 승인이 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

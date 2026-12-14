@@ -3,9 +3,9 @@
   "label": "윤솔",
   "specialty": "방송 진행·대화",
   "mission": "청취자 사연 대본을 원어민 자연어로 검토하되 허가 없는 개인 데이터를 쓰지 않음",
-  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
-  "runId": "49096746587",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
+  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
+  "runId": "49270089761",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n공개 검사 자료에 따르면 검토 대상 파일 `music-share/stories.html`, `music-share/requests.html`이 존재합니다. 공개 카탈로그와 승인된 사연은 각각 0건이며, 사연 원문은 제공되지 않았습니다. 기존 7개 역할 점검은 7/7 통과로 기록되어 있습니다.\n\n## 담당자 판단\n사연 원문이 없어 원어민스러운 표현이나 방송 대화 흐름을 실제로 검토할 수 없습니다. 기존 점검 결과만으로 개별 사연의 품질이나 승인 여부를 판단할 수는 없습니다.\n\n## 미해결 사항\n검토할 사연의 승인된 원문과 요청 맥락이 없습니다. 개인 정보 포함 여부도 확인되지 않았습니다.\n\n## 다음 실제 작업\n승인된 사연 원문과 필요한 맥락을 제공받은 뒤, 개인 정보를 제외하거나 적법한 동의를 확인하고 자연스러운 방송 대화체로 검토해야 합니다.\n\n## 승인 필요 여부\n이 공개 자료만 근거로 한 보고에는 별도 승인이 필요하지 않습니다. 사연 원문에 접근하거나 개인 데이터를 활용하는 작업에는 적절한 승인 또는 동의가 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

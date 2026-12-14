@@ -3,9 +3,9 @@
   "label": "방송 편성 총괄",
   "specialty": "방송 편성·운영",
   "mission": "자작곡 방송 편성과 공개 사연 순서를 검토",
-  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
-  "runId": "49096746587",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
+  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
+  "runId": "49270089761",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 카탈로그 곡은 0개, 승인된 공개 사연은 0개입니다.\n- `radio-show.html`과 `stories.html` 파일의 존재는 확인됐지만, 내용·동작·실제 편성은 확인되지 않았습니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록돼 있습니다. 전문가 에이전시 기록은 11건이며 모델 보고는 0건입니다.\n- 공개 소스만 확인했으며 Suno 계정·기기 파일시스템에는 접근하지 않았습니다. 전화 라이브러리 곡은 서버에서 접근 불가, BIGO 실제 청취 송출은 미검증, 정산 기록은 미연결입니다.\n\n## 담당자 판단\n현재 근거로는 자작곡 방송 편성이나 공개 사연 순서를 정할 수 없습니다. 기존 점검 통과와 파일 존재는 곡·사연의 승인 또는 방송 적합성을 입증하지 않습니다.\n\n## 미해결 사항\n곡의 저작권·공개 가능 여부, Suno 비공개 곡의 상태, 사연 내용과 공개 승인, BIGO 청취 송출, 실제 정산 및 Android 실기기 동작은 확인되지 않았습니다. MARU 2025 원본 소스도 찾지 못한 것으로 기록돼 있습니다.\n\n## 다음 실제 작업\n담당자가 곡 목록과 공개 권한을 확인하고, 사연을 검토해 공개 승인을 받은 뒤 편성 순서를 확정해야 합니다. 송출·정산·기기 동작은 각각 실제 계정, 정산 자료, Android 기기에서 별도로 검증해야 합니다.\n\n## 승인 필요 여부\n**필요합니다.** 곡과 사연의 공개 승인 및 최종 편성 승인이 확인되기 전에는 방송 공개 순서를 확정하거나 공개해서는 안 됩니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

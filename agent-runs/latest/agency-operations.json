@@ -3,9 +3,9 @@
   "label": "MARU 에이전시",
   "specialty": "운영·정산",
   "mission": "공개 음원·승인 사연과 실제 정산 증빙을 구분, 수익·수수료 미확인을 명시",
-  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
-  "runId": "49096746587",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
+  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
+  "runId": "49270089761",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
   "execution": "evidence_checks_performed",
   "checks": [
     {

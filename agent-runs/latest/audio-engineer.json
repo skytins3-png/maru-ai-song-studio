@@ -3,9 +3,9 @@
   "label": "하람",
   "specialty": "음향·송출",
   "mission": "실청취 증거와 오디오 음질 검사 결과를 구분",
-  "checkedAt": "2026-12-13T10:11:05.204506+00:00",
-  "runId": "49096746587",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49096746587",
+  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
+  "runId": "49270089761",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
   "execution": "evidence_checks_performed",
   "checks": [
     {
