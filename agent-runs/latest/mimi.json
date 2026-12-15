@@ -3,9 +3,9 @@
   "label": "MIMI",
   "specialty": "방송 음향",
   "mission": "RADIO 음원 등록과 BIGO 실제 청취 송출 검증을 서로 구분해 분석",
-  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
-  "runId": "49270089761",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
+  "checkedAt": "2026-12-15T16:56:48.771319+00:00",
+  "runId": "49595848252",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49595848252",
   "execution": "evidence_checks_performed",
   "checks": [
     {

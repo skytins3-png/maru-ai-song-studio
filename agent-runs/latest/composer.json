@@ -3,9 +3,9 @@
   "label": "라온",
   "specialty": "작곡",
   "mission": "자작곡 제작·진행 데이터가 실제로 있는지 확인",
-  "checkedAt": "2026-12-14T10:56:03.755616+00:00",
-  "runId": "49270089761",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49270089761",
+  "checkedAt": "2026-12-15T16:56:48.771319+00:00",
+  "runId": "49595848252",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49595848252",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준 점검 시각은 2026-12-15 16:56:48 UTC입니다. 공개 카탈로그와 승인된 스토리는 각각 0건입니다.\n- 관련 페이지와 브라우저 테스트 파일은 존재하지만, 파일 존재만으로 곡 제작·진행 데이터가 있거나 테스트가 통과했다고 볼 수 없습니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록되어 있으나, 이는 14:59 UTC에 확인된 별도 점검 결과입니다. 에이전시 기록에는 사례 11건, 모델 보고서 0건이 기록되어 있습니다.\n- Suno 비공개 곡 전체 다운로드 확인은 실패했습니다. Suno 로그인 세션과 모바일 내부 파일에 연결되지 않았으며, BIGO 실제 청취 송출·정산 자료도 확인되지 않았습니다.\n\n## 담당자 판단\n현재 제공된 근거만으로는 자작곡의 실제 제작물이나 진행 데이터를 확인할 수 없습니다. 웹 페이지·테스트 파일과 과거 점검 기록은 존재하지만, 곡 자체의 존재나 제작 완료를 입증하지는 않습니다.\n\n## 미해결 사항\n- Suno 비공개 곡 및 휴대폰 라이브러리 접근 여부\n- 곡별 제작 이력, 진행 상태, 저작권·사용 권한\n- BIGO 청취 송출 및 실제 정산 기록\n- Android 실기기 테스트 결과와 원본 MARU2025 소스\n\n## 다음 실제 작업\n권한을 확인한 뒤 Suno 계정과 기기에서 곡 목록·제작 이력을 대조하고, 승인된 공개 범위에서 곡별 진행 자료를 기록해야 합니다. 별도로 BIGO 송출·정산 자료와 Android 실기기 테스트를 실제 환경에서 확인해야 합니다.\n\n## 승인 필요 여부\n필요합니다. 비공개 계정·기기 자료 접근, 곡의 공개·사용 및 저작권 확인, 정산 자료 열람, 실기기 테스트에는 해당 계정·기기 소유자 또는 권한자의 승인과 접근 권한이 선행되어야 합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
