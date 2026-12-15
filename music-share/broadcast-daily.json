@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-14T20:58:20+00:00",
+  "generatedAt": "2026-12-15T19:35:56+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 3.7,
-      "windKmh": 11.5,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-15T05:45",
+      "temperatureC": 4.2,
+      "windKmh": 9.7,
+      "weatherCode": 55,
+      "observedLocal": "2026-12-16T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 3.4,
-      "windKmh": 9.2,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-15T05:45",
+      "temperatureC": 4.3,
+      "windKmh": 5.4,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-16T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 6.6,
-      "windKmh": 12.8,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-15T05:45",
+      "temperatureC": 7.0,
+      "windKmh": 8.3,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-16T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 3.0,
-      "windKmh": 15.2,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-15T05:45",
+      "temperatureC": 4.2,
+      "windKmh": 13.3,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-16T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 3.9,
-      "windKmh": 4.0,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-15T05:45",
+      "temperatureC": 4.0,
+      "windKmh": 3.6,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-16T04:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T19:37:42+00:00"
+      "publishedAt": "2026-12-15T19:32:53+00:00"
     },
     {
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T19:35:45+00:00"
+      "publishedAt": "2026-12-15T18:22:58+00:00"
     },
     {
-      "title": "Thousands dress up as Santa for annual Mexico City race",
-      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-14T19:31:20+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-15T18:02:43+00:00"
     },
     {
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T18:16:02+00:00"
+      "publishedAt": "2026-12-15T17:42:03+00:00"
     },
     {
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T18:07:22+00:00"
+      "publishedAt": "2026-12-15T17:38:11+00:00"
     },
     {
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T18:06:30+00:00"
+      "publishedAt": "2026-12-15T17:32:27+00:00"
     },
     {
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T17:55:28+00:00"
+      "publishedAt": "2026-12-15T17:02:38+00:00"
     },
     {
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T17:53:53+00:00"
+      "publishedAt": "2026-12-15T16:49:17+00:00"
     },
     {
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-14T17:53:10+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-15T14:06:38+00:00"
     },
     {
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-14T17:17:00+00:00"
+      "category": "Technology",
+      "publishedAt": "2026-12-15T13:21:46+00:00"
     },
     {
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T16:23:19+00:00"
+      "publishedAt": "2026-12-15T12:51:18+00:00"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-14T16:03:02+00:00"
+      "publishedAt": "2026-12-15T11:32:52+00:00"
     }
   ]
 }
