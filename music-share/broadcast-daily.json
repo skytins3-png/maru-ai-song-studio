@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-15T19:35:56+00:00",
+  "generatedAt": "2026-12-16T09:12:56+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 4.2,
-      "windKmh": 9.7,
+      "temperatureC": 4.9,
+      "windKmh": 4.3,
       "weatherCode": 55,
-      "observedLocal": "2026-12-16T04:30",
+      "observedLocal": "2026-12-16T18:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.3,
-      "windKmh": 5.4,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-16T04:30",
+      "temperatureC": 4.7,
+      "windKmh": 5.2,
+      "weatherCode": 53,
+      "observedLocal": "2026-12-16T18:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 7.0,
-      "windKmh": 8.3,
+      "temperatureC": 9.4,
+      "windKmh": 10.6,
       "weatherCode": 51,
-      "observedLocal": "2026-12-16T04:30",
+      "observedLocal": "2026-12-16T18:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 4.2,
-      "windKmh": 13.3,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-16T04:30",
+      "temperatureC": 4.6,
+      "windKmh": 10.7,
+      "weatherCode": 53,
+      "observedLocal": "2026-12-16T18:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 4.0,
-      "windKmh": 3.6,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-16T04:30",
+      "temperatureC": 6.5,
+      "windKmh": 1.1,
+      "weatherCode": 55,
+      "observedLocal": "2026-12-16T18:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T19:32:53+00:00"
-    },
-    {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T18:22:58+00:00"
-    },
-    {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-15T18:02:43+00:00"
+      "publishedAt": "2026-12-16T07:42:40+00:00"
     },
     {
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-16T06:21:05+00:00"
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-16T05:55:59+00:00"
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-15T17:42:03+00:00"
+      "publishedAt": "2026-12-16T05:53:15+00:00"
+    },
+    {
+      "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T04:54:22+00:00"
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T01:44:27+00:00"
+    },
+    {
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T00:25:42+00:00"
+    },
+    {
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T00:23:55+00:00"
+    },
+    {
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-15T23:08:57+00:00"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-15T17:38:11+00:00"
+      "publishedAt": "2026-12-15T21:32:38+00:00"
     },
     {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T17:32:27+00:00"
-    },
-    {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T17:02:38+00:00"
-    },
-    {
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T16:49:17+00:00"
-    },
-    {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-15T14:06:38+00:00"
+      "publishedAt": "2026-12-15T21:00:00+00:00"
     },
     {
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-15T13:21:46+00:00"
-    },
-    {
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-15T12:51:18+00:00"
-    },
-    {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T11:32:52+00:00"
+      "publishedAt": "2026-12-15T19:32:53+00:00"
     }
   ]
 }
