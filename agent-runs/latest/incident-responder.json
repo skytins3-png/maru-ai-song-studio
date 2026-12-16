@@ -3,9 +3,9 @@
   "label": "태경",
   "specialty": "장애 대응",
   "mission": "실제 오류 로그가 있을 때만 장애 대응 기록 제시",
-  "checkedAt": "2026-12-15T16:56:48.771319+00:00",
-  "runId": "49595848252",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49595848252",
+  "checkedAt": "2026-12-16T10:15:55.686118+00:00",
+  "runId": "49772861443",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49772861443",
   "execution": "evidence_checks_performed",
   "checks": [
     {

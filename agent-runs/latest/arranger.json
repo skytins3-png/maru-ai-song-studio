@@ -3,9 +3,9 @@
   "label": "서율",
   "specialty": "편곡",
   "mission": "악기 편성과 공개 원곡 메타데이터 검토",
-  "checkedAt": "2026-12-15T16:56:48.771319+00:00",
-  "runId": "49595848252",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49595848252",
+  "checkedAt": "2026-12-16T10:15:55.686118+00:00",
+  "runId": "49772861443",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49772861443",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n공개 검사 자료상 공개 카탈로그와 승인된 스토리는 각각 0건입니다. 검토 대상 파일 두 개(`mobile-suno.html`, `radio-show.html`)의 존재만 확인됐으며, 내용은 제공되지 않았습니다. 기존 7개 역할 감사는 7/7 통과했지만 마지막 확인은 2026-12-15 14:59 UTC입니다. 기존 전문가 에이전시 자료는 11개 사례, 모델 보고 0건입니다. Suno 비공개 곡·휴대폰 라이브러리·BIGO 실제 청취 음성·정산 자료에는 접근하거나 확인하지 못했습니다.\n\n## 담당자 판단\n편곡 관점에서 검토할 공개 원곡 메타데이터나 개별 곡 정보가 현재 근거에 없습니다. 따라서 악기 편성, 편곡 적합성, 원곡 출처 및 권리 상태를 판단할 수 없습니다. 기존 감사 결과도 이번 개별 곡 검토를 대신하지 않습니다.\n\n## 미해결 사항\n검토 가능한 곡 목록과 공개 출처, 각 곡의 메타데이터 및 편곡 검토 범위가 확인되지 않았습니다. 저작권·사용 허가, BIGO 송출 여부와 실제 정산도 근거가 없습니다.\n\n## 다음 실제 작업\n승인된 공개 카탈로그와 원곡 출처·메타데이터를 확보한 뒤, 곡별 악기 구성과 편곡 가능성을 검토해야 합니다. 권리 및 송출 관련 사항은 담당 자료와 기록으로 별도 확인해야 합니다.\n\n## 승인 필요 여부\n필요합니다. 곡 자료나 계정 기반 자료에 접근해야 한다면 권한 승인을 먼저 받아야 합니다. 현재 근거만으로 개별 곡의 편곡이나 공개·송출에 대한 승인을 판단할 수 없습니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
