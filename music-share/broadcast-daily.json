@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-16T09:12:56+00:00",
+  "generatedAt": "2026-12-16T21:08:14+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 4.9,
-      "windKmh": 4.3,
-      "weatherCode": 55,
-      "observedLocal": "2026-12-16T18:00",
+      "temperatureC": 4.2,
+      "windKmh": 6.1,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-17T06:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.7,
-      "windKmh": 5.2,
-      "weatherCode": 53,
-      "observedLocal": "2026-12-16T18:00",
+      "temperatureC": 4.3,
+      "windKmh": 8.6,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-17T06:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 9.4,
-      "windKmh": 10.6,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-16T18:00",
+      "temperatureC": 7.1,
+      "windKmh": 12.4,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-17T06:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 4.6,
-      "windKmh": 10.7,
-      "weatherCode": 53,
-      "observedLocal": "2026-12-16T18:00",
+      "temperatureC": 4.5,
+      "windKmh": 22.4,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-17T06:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 6.5,
-      "windKmh": 1.1,
-      "weatherCode": 55,
-      "observedLocal": "2026-12-16T18:00",
+      "temperatureC": 5.5,
+      "windKmh": 6.5,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-17T06:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T07:42:40+00:00"
+      "category": "World",
+      "publishedAt": "2026-12-16T20:46:34+00:00"
     },
     {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T19:26:16+00:00"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-16T06:21:05+00:00"
+      "publishedAt": "2026-12-16T19:05:16+00:00"
+    },
+    {
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T18:10:29+00:00"
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T17:46:06+00:00"
+    },
+    {
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T17:45:34+00:00"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T16:54:50+00:00"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T16:02:12+00:00"
+    },
+    {
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T15:46:04+00:00"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-16T05:55:59+00:00"
+      "publishedAt": "2026-12-16T14:30:12+00:00"
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-16T05:53:15+00:00"
+      "publishedAt": "2026-12-16T14:22:58+00:00"
     },
     {
-      "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-16T04:54:22+00:00"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-16T01:44:27+00:00"
-    },
-    {
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-16T00:25:42+00:00"
-    },
-    {
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-16T00:23:55+00:00"
-    },
-    {
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-15T23:08:57+00:00"
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T21:32:38+00:00"
-    },
-    {
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-15T21:00:00+00:00"
-    },
-    {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-15T19:32:53+00:00"
+      "publishedAt": "2026-12-16T14:21:56+00:00"
     }
   ]
 }
