@@ -1,12 +1,12 @@
 {
-  "caseId": "incident-responder-20261215",
+  "caseId": "incident-responder-20261216",
   "agentId": "incident-responder",
   "agentName": "태경",
   "caseTitle": "복구·사고 대응 점검",
   "mission": "실제 사고 제보가 없으면 해결 완료를 선언하지 않음",
-  "checkedAt": "2026-12-15T19:29:39.616578+00:00",
-  "runId": "49627829018",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49627829018",
+  "checkedAt": "2026-12-16T11:43:12.954622+00:00",
+  "runId": "49788555091",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49788555091",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [

@@ -1,19 +1,19 @@
 {
-  "caseId": "research-qa-20261215",
+  "caseId": "research-qa-20261216",
   "agentId": "research-qa",
   "agentName": "지안",
   "caseTitle": "공개 자료 최신성 점검",
   "mission": "뉴스·날씨 타임스탬프와 출처 수 확인",
-  "checkedAt": "2026-12-15T19:29:39.616578+00:00",
-  "runId": "49627829018",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49627829018",
+  "checkedAt": "2026-12-16T11:43:12.954622+00:00",
+  "runId": "49788555091",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49788555091",
   "automationType": "repository_evidence_audit",
   "reportStatus": "checks_passed",
   "checks": [
     {
       "check": "뉴스·날씨 수집 시간 유효",
       "passed": true,
-      "evidence": "생성 시각: 2026-12-14T20:58:20+00:00 (현재로부터 22.52시간)"
+      "evidence": "생성 시각: 2026-12-16T09:12:56+00:00 (현재로부터 2.5시간)"
     },
     {
       "check": "뉴스 항목 확인",
