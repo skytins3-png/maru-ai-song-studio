@@ -1,12 +1,12 @@
 {
-  "caseId": "broadcast-director-20261216",
+  "caseId": "broadcast-director-20261217",
   "agentId": "broadcast-director",
   "agentName": "아환",
   "caseTitle": "방송 편성 준비",
   "mission": "편성 검토 가능한 공개 방송 자료가 있는지 확인",
-  "checkedAt": "2026-12-16T11:43:12.954622+00:00",
-  "runId": "49788555091",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49788555091",
+  "checkedAt": "2026-12-17T05:44:35.937318+00:00",
+  "runId": "49986103528",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49986103528",
   "automationType": "repository_evidence_audit",
   "reportStatus": "checks_passed",
   "checks": [
@@ -18,7 +18,7 @@
     {
       "check": "방송 자료 시각 확인",
       "passed": true,
-      "evidence": "2026-12-16T09:12:56+00:00"
+      "evidence": "2026-12-16T21:08:14+00:00"
     }
   ],
   "modelInference": {

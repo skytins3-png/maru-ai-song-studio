@@ -1,12 +1,12 @@
 {
-  "caseId": "conversation-20261216",
+  "caseId": "conversation-20261217",
   "agentId": "conversation",
   "agentName": "윤솔",
   "caseTitle": "사연·방송 대본 검토",
   "mission": "승인된 공개 사연 수와 공개 여부 확인",
-  "checkedAt": "2026-12-16T11:43:12.954622+00:00",
-  "runId": "49788555091",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49788555091",
+  "checkedAt": "2026-12-17T05:44:35.937318+00:00",
+  "runId": "49986103528",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49986103528",
   "automationType": "repository_evidence_audit",
   "reportStatus": "checks_passed",
   "checks": [

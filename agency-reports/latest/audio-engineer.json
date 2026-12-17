@@ -1,12 +1,12 @@
 {
-  "caseId": "audio-engineer-20261216",
+  "caseId": "audio-engineer-20261217",
   "agentId": "audio-engineer",
   "agentName": "하람",
   "caseTitle": "실제 송출 근거 확인",
   "mission": "음원 재생 UI와 실제 BIGO 청취 증거를 분리 검토",
-  "checkedAt": "2026-12-16T11:43:12.954622+00:00",
-  "runId": "49788555091",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49788555091",
+  "checkedAt": "2026-12-17T05:44:35.937318+00:00",
+  "runId": "49986103528",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49986103528",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [
