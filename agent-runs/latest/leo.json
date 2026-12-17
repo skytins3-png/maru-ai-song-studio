@@ -3,9 +3,9 @@
   "label": "LEO",
   "specialty": "코드·품질",
   "mission": "현재 GitHub 자동 시험의 성공과 실제 휴대폰 작동을 구별하고 확인할 테스트를 제안",
-  "checkedAt": "2026-12-16T10:15:55.686118+00:00",
-  "runId": "49772861443",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49772861443",
+  "checkedAt": "2026-12-17T03:25:45.307609+00:00",
+  "runId": "49967500436",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49967500436",
   "execution": "evidence_checks_performed",
   "checks": [
     {

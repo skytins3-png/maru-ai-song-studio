@@ -3,9 +3,9 @@
   "label": "도윤",
   "specialty": "보안·방어",
   "mission": "위험한 공개 업로드와 외부 앱 비밀정보 접근 여부 점검",
-  "checkedAt": "2026-12-16T10:15:55.686118+00:00",
-  "runId": "49772861443",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49772861443",
+  "checkedAt": "2026-12-17T03:25:45.307609+00:00",
+  "runId": "49967500436",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49967500436",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 자료 출처는 현재 공개 소스 파일뿐이며, Suno 계정이나 BIGO 계정, 기기 파일시스템은 확인하지 않았습니다.\n- 공개 카탈로그와 승인된 스토리 수는 각각 0입니다.\n- `music-share/requests.html` 및 `music-share/stories.html` 파일이 존재한다는 검사 결과만 확인됩니다. 파일 내용이나 실제 업로드 동작은 검사되지 않았습니다.\n- 휴대폰 라이브러리 트랙, Suno 비공개 곡, BIGO 실청취자 송출, 정산 기록은 각각 서버에서 접근 불가·미확인·연결 안 됨 상태입니다. MARU 2025 원본 소스도 찾지 못한 것으로 기록돼 있습니다.\n- 기존 7개 역할 감사는 7/7 통과로 기록돼 있으나, 세부 검사 범위와 결과는 제공되지 않았습니다.\n\n## 담당자 판단\n- 현재 근거만으로는 공개 업로드에 위험한 콘텐츠가 있는지, 외부 앱의 비밀정보에 접근하거나 노출되는지 판단할 수 없습니다. 대상 파일의 존재 여부는 안전성 검증의 증거가 아닙니다.\n- 카탈로그와 승인된 스토리가 0이라는 사실은 해당 자료에서 공개 항목이 확인되지 않았다는 뜻일 뿐, 다른 경로의 업로드나 비밀정보 접근이 없다는 보장은 아닙니다.\n\n## 미해결 사항\n- 두 파일의 실제 내용, 업로드·공개 범위, 승인 및 삭제 절차.\n- 외부 앱 연동 코드가 비밀정보를 읽거나 저장·전송하는지 여부.\n- Suno 비공개 곡의 취급, BIGO 실제 송출, 정산 내역, Android 실기기 동작.\n- 기존 감사의 범위와 최신성.\n\n## 다음 실제 작업\n- 권한이 있는 환경에서 두 대상 파일과 관련 업로드·연동 경로를 확인하고, 공개 전 승인 및 민감정보 노출 여부를 점검합니다.\n- 실제 계정·기기 확인이 필요하면 해당 자원에 대한 적절한 권한을 확보한 뒤 별도로 검증하고, 결과와 증거 범위를 기록합니다.\n\n## 승인 필요 여부\n- 이 근거만으로 작성한 보고에는 별도 승인이 필요하지 않습니다.\n- 계정, 기기, 비공개 콘텐츠 또는 정산 기록에 접근하는 후속 확인은 적절한 접근 권한과 담당자 승인이 필요합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
