@@ -1,54 +1,96 @@
 {
-  "generatedAt": "2026-12-17T15:07:59+00:00",
+  "generatedAt": "2026-12-17T20:35:56+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
       "temperatureC": 0.9,
-      "windKmh": 8.2,
+      "windKmh": 6.0,
       "weatherCode": 1,
-      "observedLocal": "2026-12-18T00:00",
+      "observedLocal": "2026-12-18T05:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 4.0,
-      "windKmh": 9.0,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-18T00:00",
+      "temperatureC": -0.9,
+      "windKmh": 7.9,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-18T05:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 3.4,
-      "windKmh": 8.0,
+      "temperatureC": 2.2,
+      "windKmh": 7.0,
       "weatherCode": 0,
-      "observedLocal": "2026-12-18T00:00",
+      "observedLocal": "2026-12-18T05:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 5.1,
-      "windKmh": 22.9,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-18T00:00",
+      "temperatureC": -1.2,
+      "windKmh": 20.7,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-18T05:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 3.0,
-      "windKmh": 7.9,
+      "temperatureC": 2.8,
+      "windKmh": 6.2,
       "weatherCode": 0,
-      "observedLocal": "2026-12-18T00:00",
+      "observedLocal": "2026-12-18T05:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T19:29:17+00:00"
+    },
+    {
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T18:26:09+00:00"
+    },
+    {
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T17:46:04+00:00"
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T16:38:34+00:00"
+    },
+    {
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T15:55:52+00:00"
+    },
+    {
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-17T15:54:00+00:00"
+    },
     {
       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
@@ -78,13 +120,6 @@
       "publishedAt": "2026-12-17T13:52:29+00:00"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-17T13:27:38+00:00"
-    },
-    {
       "title": "England's esports team crowned champions of Europe",
       "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -97,41 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-17T12:55:51+00:00"
-    },
-    {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-17T11:20:14+00:00"
-    },
-    {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-17T10:59:20+00:00"
-    },
-    {
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-17T10:55:00+00:00"
-    },
-    {
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-17T10:12:48+00:00"
-    },
-    {
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T10:07:16+00:00"
     }
   ]
 }
