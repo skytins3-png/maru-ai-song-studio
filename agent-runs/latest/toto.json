@@ -3,9 +3,9 @@
   "label": "TOTO",
   "specialty": "연동·자동화",
   "mission": "음원·사연·신청곡 데이터 흐름 및 실행 권한의 연결 상태를 분석",
-  "checkedAt": "2026-12-17T03:25:45.307609+00:00",
-  "runId": "49967500436",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49967500436",
+  "checkedAt": "2026-12-18T02:37:01.424890+00:00",
+  "runId": "50210758644",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50210758644",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준으로만 확인했으며, Suno·BIGO 계정이나 기기 파일에는 접근하지 않았습니다.\n- 공개 음원 카탈로그와 승인된 사연은 각각 0건입니다.\n- 기존 7개 역할 감사는 7/7 통과로 기록되어 있으나, 마지막 확인 시각은 2026-12-17입니다.\n- 기존 에이전시 기록은 11건이며 모델 보고서는 0건입니다.\n- `mobile-hub/agency.html`과 `music-share/requests.html`의 존재는 확인됐습니다. 관련 페이지와 테스트 파일도 목록에 있으나, 파일 존재만으로 동작·연동을 확인한 것은 아닙니다.\n- 서버에서 휴대폰 음원 라이브러리에 접근할 수 없고, Suno 비공개 곡은 접근 불가, BIGO 실제 청취 송출은 미검증, 정산 기록은 미연결, MARU 2025 원본 소스는 미발견으로 기록돼 있습니다.\n\n## 담당자 판단\n음원·사연·신청곡의 실제 데이터 흐름이나 실행 권한이 연결됐다고 판단할 근거는 부족합니다. 특히 신청곡 페이지의 존재는 신청곡 수집·승인·송출의 작동을 입증하지 않으며, 사연 승인 데이터가 0건이라 승인 이후 흐름도 확인할 수 없습니다. 기존 감사 결과는 기록된 검사 범위의 통과를 뜻할 뿐, 현재 외부 계정·기기·송출 상태까지 보증하지 않습니다.\n\n## 미해결 사항\n- 신청곡과 사연이 실제로 저장·검토·승인되는지, 그리고 승인 결과가 음원 재생 또는 송출 단계에 전달되는지\n- 담당자·시스템별 실행 권한과 승인 경계가 무엇인지\n- Suno 곡 접근, BIGO 청취 송출, 정산 연결이 실제로 가능한지\n- 7개 역할 감사의 최신 상태와 검사 범위\n\n## 다음 실제 작업\n승인된 테스트 데이터와 담당자 확인을 바탕으로 신청곡 접수부터 승인·재생 전달까지의 각 단계를 점검하고, 단계별 권한·기록·실패 상태를 확인해야 합니다. 외부 계정, 실제 송출, 정산 또는 Android 기기 검증은 해당 접근 권한과 테스트 조건을 확보한 뒤 별도로 수행하고 결과를 기록해야 합니다.\n\n## 승인 필요 여부\n외부 계정 접근, 실제 BIGO 송출, 정산 기록 확인, 운영 데이터 변경 또는 자동 실행을 진행하려면 해당 권한 보유자의 승인이 필요합니다. 제공된 근거에는 그러한 승인이 확인되지 않으므로, 현재 실제 운영 작업은 승인 여부 확인 전까지 진행할 수 없습니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

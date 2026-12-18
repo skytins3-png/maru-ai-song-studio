@@ -3,9 +3,9 @@
   "label": "라온",
   "specialty": "작곡",
   "mission": "자작곡 제작·진행 데이터가 실제로 있는지 확인",
-  "checkedAt": "2026-12-17T03:25:45.307609+00:00",
-  "runId": "49967500436",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/49967500436",
+  "checkedAt": "2026-12-18T02:37:01.424890+00:00",
+  "runId": "50210758644",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50210758644",
   "execution": "evidence_checks_performed",
   "checks": [
     {
