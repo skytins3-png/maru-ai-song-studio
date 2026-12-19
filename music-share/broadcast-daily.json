@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-18T20:33:49+00:00",
+  "generatedAt": "2026-12-19T05:19:43+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": -4.7,
-      "windKmh": 4.8,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-19T05:30",
+      "temperatureC": 2.3,
+      "windKmh": 16.4,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-19T14:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -4.1,
-      "windKmh": 6.0,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-19T05:30",
+      "temperatureC": 1.0,
+      "windKmh": 8.4,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-19T14:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 2.0,
-      "windKmh": 9.1,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-19T05:30",
+      "temperatureC": 8.2,
+      "windKmh": 8.7,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-19T14:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -3.9,
-      "windKmh": 19.2,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-19T05:30",
+      "temperatureC": 0.5,
+      "windKmh": 22.2,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-19T14:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": -0.8,
-      "windKmh": 7.2,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-19T05:30",
+      "temperatureC": 4.8,
+      "windKmh": 10.2,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-19T14:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-18T20:23:54+00:00"
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-18T19:57:35+00:00"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-18T19:55:02+00:00"
-    },
-    {
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-18T19:09:26+00:00"
-    },
-    {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T18:22:59+00:00"
+      "publishedAt": "2026-12-19T05:13:33+00:00"
     },
     {
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-19T04:47:47+00:00"
+    },
+    {
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-19T03:33:24+00:00"
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-19T03:10:23+00:00"
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-19T01:58:10+00:00"
+    },
+    {
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "Technology",
-      "publishedAt": "2026-12-18T18:08:57+00:00"
+      "publishedAt": "2026-12-19T01:00:00+00:00"
     },
     {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T16:25:48+00:00"
+      "publishedAt": "2026-12-19T00:33:50+00:00"
     },
     {
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T16:24:32+00:00"
+      "publishedAt": "2026-12-19T00:28:59+00:00"
     },
     {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T15:51:58+00:00"
+      "publishedAt": "2026-12-19T00:16:22+00:00"
     },
     {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T15:20:54+00:00"
-    },
-    {
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T14:43:54+00:00"
+      "publishedAt": "2026-12-19T00:12:39+00:00"
     },
     {
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-18T14:21:37+00:00"
+      "publishedAt": "2026-12-19T00:01:55+00:00"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-18T23:54:54+00:00"
     }
   ]
 }
