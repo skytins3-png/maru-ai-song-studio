@@ -3,9 +3,9 @@
   "label": "TORI",
   "specialty": "보안 감사",
   "mission": "최소 권한·로그인·저작권 및 개인정보 공개 위험을 검토",
-  "checkedAt": "2026-12-19T02:29:10.345295+00:00",
-  "runId": "50431846547",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50431846547",
+  "checkedAt": "2026-12-20T02:10:15.063129+00:00",
+  "runId": "50568810858",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50568810858",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 기준으로만 확인했으며 Suno/BIGO 계정이나 기기 파일에는 접근하지 않았습니다.\n- 공개 카탈로그와 승인된 스토리는 각각 0건입니다. 기존 7개 역할 감사는 7/7 통과로 기록되어 있습니다.\n- `mobile-hub/agents.html`, `music-share/stories.html` 등 지정 파일의 존재만 확인됐습니다. 파일 내용은 제공된 근거에 없습니다.\n- 휴대폰 라이브러리·Suno 비공개 곡은 서버에서 접근 불가, BIGO 실제 청취 송출은 미검증, 정산 기록은 미연결, MARU 2025 원본은 미발견으로 기록되어 있습니다.\n\n## 담당자 판단\n- 계정·기기·비공개 데이터 접근 및 실제 송출·정산 여부는 이 근거로 판단할 수 없습니다.\n- 파일 존재와 과거 감사 통과 기록만으로 현재 구현의 최소 권한, 로그인 보호, 저작권 처리 또는 개인정보 공개 안전성을 입증할 수 없습니다.\n- 현재 근거에서 저작권 침해나 개인정보 노출이 확인됐다고 단정할 수 없습니다.\n\n## 미해결 사항\n- 검토 대상 파일의 실제 권한·로그인 흐름, 공개 데이터 범위, 저작권 동의·출처 처리 여부.\n- Suno 곡 권리·공개 설정, BIGO 송출 및 실제 정산 내역, Android 실기기 동작 여부.\n\n## 다음 실제 작업\n- 공개 페이지와 관련 코드를 직접 점검해 인증·권한 경계, 개인정보 노출, 저작권 고지·동의 흐름을 확인합니다.\n- 계정·결제·비공개 곡·실기기 검증은 권한을 갖춘 담당자가 승인된 절차로 별도 확인하고 결과를 기록합니다.\n\n## 승인 필요 여부\n- 현재 공개 소스 검토에는 추가 승인이 필요하다고 볼 근거가 없습니다.\n- 계정 로그인, 비공개 곡·청취 정보, 정산 자료 또는 실기기에 접근하는 작업 전에는 해당 자산의 소유자·관리자 승인과 접근 범위 확인이 필요합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
