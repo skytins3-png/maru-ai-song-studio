@@ -1,8 +1,61 @@
 {
-  "generatedAt": "2026-12-20T20:07:30+00:00",
+  "generatedAt": "2026-12-20T23:37:25+00:00",
   "timezone": "Asia/Seoul",
-  "weather": {},
+  "weather": {
+    "Daejeon": {
+      "city": "Daejeon",
+      "temperatureC": -6.1,
+      "windKmh": 6.0,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-21T08:30",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Seoul": {
+      "city": "Seoul",
+      "temperatureC": -4.6,
+      "windKmh": 0.8,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-21T08:30",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Busan": {
+      "city": "Busan",
+      "temperatureC": 1.5,
+      "windKmh": 12.8,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-21T08:30",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Incheon": {
+      "city": "Incheon",
+      "temperatureC": -4.7,
+      "windKmh": 7.1,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-21T08:30",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    },
+    "Daegu": {
+      "city": "Daegu",
+      "temperatureC": -1.5,
+      "windKmh": 9.5,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-21T08:30",
+      "source": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/"
+    }
+  },
   "news": [
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-20T22:19:15+00:00"
+    },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -23,13 +76,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-20T16:23:27+00:00"
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-20T15:50:30+00:00"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
