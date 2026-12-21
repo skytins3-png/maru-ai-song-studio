@@ -3,9 +3,9 @@
   "label": "TOTO",
   "specialty": "연동·자동화",
   "mission": "음원·사연·신청곡 데이터 흐름 및 실행 권한의 연결 상태를 분석",
-  "checkedAt": "2026-12-20T02:10:15.063129+00:00",
-  "runId": "50568810858",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50568810858",
+  "checkedAt": "2026-12-21T02:28:43.742847+00:00",
+  "runId": "50714511541",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50714511541",
   "execution": "evidence_checks_performed",
   "checks": [
     {
