@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-22T11:41:16+00:00",
+  "generatedAt": "2026-12-22T19:23:04+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 2.6,
-      "windKmh": 5.4,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-22T20:30",
+      "temperatureC": -0.6,
+      "windKmh": 4.8,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-23T04:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 3.2,
-      "windKmh": 5.4,
+      "temperatureC": 1.1,
+      "windKmh": 3.0,
       "weatherCode": 1,
-      "observedLocal": "2026-12-22T20:30",
+      "observedLocal": "2026-12-23T04:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 4.8,
-      "windKmh": 3.7,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-22T20:30",
+      "temperatureC": 1.8,
+      "windKmh": 6.6,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-23T04:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 3.0,
-      "windKmh": 10.2,
+      "temperatureC": 2.5,
+      "windKmh": 11.5,
       "weatherCode": 2,
-      "observedLocal": "2026-12-22T20:30",
+      "observedLocal": "2026-12-23T04:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 3.4,
-      "windKmh": 5.5,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-22T20:30",
+      "temperatureC": 0.5,
+      "windKmh": 1.9,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-23T04:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-22T18:59:35+00:00"
+    },
+    {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-22T18:05:19+00:00"
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-22T17:58:06+00:00"
+    },
+    {
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
       "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T11:40:09+00:00"
+      "publishedAt": "2026-12-22T17:38:10+00:00"
     },
     {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T17:21:29+00:00"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T09:11:43+00:00"
+      "publishedAt": "2026-12-22T17:11:51+00:00"
     },
     {
-      "title": "India bans foreigners from joining anti-government protests",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T07:46:08+00:00"
+      "publishedAt": "2026-12-22T16:41:08+00:00"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-22T15:18:27+00:00"
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T06:54:51+00:00"
+      "publishedAt": "2026-12-22T14:38:28+00:00"
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T06:00:17+00:00"
+      "publishedAt": "2026-12-22T14:07:48+00:00"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T02:55:57+00:00"
+      "publishedAt": "2026-12-22T12:57:35+00:00"
     },
     {
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-22T00:34:03+00:00"
-    },
-    {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-21T23:06:49+00:00"
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-21T23:02:47+00:00"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-21T22:46:57+00:00"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-21T22:44:35+00:00"
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-21T22:13:31+00:00"
+      "publishedAt": "2026-12-22T12:47:13+00:00"
     }
   ]
 }
