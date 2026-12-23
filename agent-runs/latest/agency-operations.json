@@ -3,9 +3,9 @@
   "label": "MARU 에이전시",
   "specialty": "운영·정산",
   "mission": "공개 음원·승인 사연과 실제 정산 증빙을 구분, 수익·수수료 미확인을 명시",
-  "checkedAt": "2026-12-22T04:04:15.732495+00:00",
-  "runId": "50968596102",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/50968596102",
+  "checkedAt": "2026-12-23T03:31:36.259349+00:00",
+  "runId": "51238341908",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51238341908",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 카탈로그와 승인된 사연은 각각 0건입니다.\n- 기존 7개 역할 감사는 7/7 통과했고, 에이전시 검토 기록은 11건이지만 모델 보고서는 0건입니다. 이는 감사·검토 기록이지 실제 정산 증빙은 아닙니다.\n- 에이전시 지급 내역은 없으며 정산 근거 명세 검사는 실패했습니다. Suno 비공개 곡, BIGO 실제 청취 송출, 휴대폰 음악 보관함은 확인되지 않았습니다.\n- 관련 파일의 존재만 확인됐으며, 파일 존재가 승인·수익·지급을 증명하지는 않습니다.\n\n## 담당자 판단\n현재 공개 근거만으로는 공개 음원이나 승인 사연의 개별 사례, 실제 수익, 수수료 또는 지급 여부를 확인할 수 없습니다. 기존 감사 통과를 정산 완료로 해석할 수 없습니다.\n\n## 미해결 사항\n실제 정산 내역, 수익 산출 근거, 수수료율·공제 내역, 지급 상태가 확인되지 않았습니다. Suno·BIGO 계정 자료와 실기기 테스트도 확인되지 않았습니다.\n\n## 다음 실제 작업\n권한 있는 담당자가 공개 음원·승인 사연의 원본 근거와 실제 정산 명세·지급 증빙을 대조하고, 수익 및 수수료 산식과 지급 상태를 확인해야 합니다. 필요한 경우 별도로 계정 및 기기 검증을 수행해야 합니다.\n\n## 승인 필요 여부\n실제 정산 자료나 계정·기기 확인을 진행하려면 적절한 권한과 승인이 필요합니다. 현재 자료만으로 승인이나 지급 완료 여부를 판정할 수 없습니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
