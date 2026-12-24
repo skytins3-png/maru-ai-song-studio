@@ -3,9 +3,9 @@
   "label": "지안",
   "specialty": "검증·리서치",
   "mission": "주어진 출처와 날짜를 보존하고 근거가 없는 주장을 지적",
-  "checkedAt": "2026-12-23T03:31:36.259349+00:00",
-  "runId": "51238341908",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51238341908",
+  "checkedAt": "2026-12-24T03:35:52.649701+00:00",
+  "runId": "51501733553",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51501733553",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 기준 시각은 **2026-12-23 03:31:36 UTC**이며, 근거 범위는 현재 공개 소스 파일뿐입니다. Suno·BIGO 계정이나 기기 파일시스템에는 접근하지 않았습니다.\n- 공개 카탈로그와 승인된 스토리는 각각 **0건**입니다.\n- `mobile-hub/agents.html`, `mobile-hub/agency.html` 파일 존재 확인은 통과했습니다. 제시된 검사 결과는 총 3개입니다.\n- 별도 기록에 기존 7개 역할 감사는 **2026-12-23 00:34:27.685Z** 기준 7/7 통과, Expert Agency 자료는 **2026-12-22 06:38:50.882905+00:00** 생성·사례 11건·모델 보고서 0건으로 기재돼 있습니다.\n\n## 담당자 판단\n- 현재 자료는 파일 존재와 과거 검사 기록을 보여줄 뿐, 카탈로그·스토리 승인이나 실제 서비스 동작을 입증하지 않습니다.\n- 따라서 Suno 비공개 곡, BIGO 실제 청취 송출, 정산, Android 실기기 테스트, 저작권 상태가 확인되거나 성공했다고 판단할 근거는 없습니다.\n- `originalMARU2025Source`는 “not_found”로 기록되어 있어, 해당 원본을 확인했다고 볼 수 없습니다.\n\n## 미해결 사항\n- 나머지 공개 소스 파일의 내용·동작과 현재 상태는 제공된 검사 결과만으로 확인되지 않았습니다.\n- 기존 감사 및 Agency 자료의 방법·범위·증빙은 제시되지 않아 결과의 독립적 재검증이 불가능합니다.\n- 실제 곡·송출·정산·기기 관련 근거와 승인 기록은 확인되지 않았습니다.\n\n## 다음 실제 작업\n- 공개 소스의 관련 파일을 직접 검토하고, 필요한 기능별 테스트 결과와 실행 시각을 기록합니다.\n- 승인된 공개 카탈로그·스토리가 있는지 확인하고, 근거가 확보될 때까지 관련 주장을 보류합니다.\n- 실제 계정, 정산 자료, 또는 Android 기기 검증이 업무 범위라면 접근 권한과 테스트 승인 여부를 먼저 확인한 뒤 별도 증빙을 수집합니다.\n\n## 승인 필요 여부\n- 제공된 사실만으로는 승인 여부를 판정할 수 없습니다. 공개 소스 검토 범위를 넘어 계정·정산 자료나 실기기에 접근하는 작업은 권한과 승인을 확인한 뒤 진행해야 합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }

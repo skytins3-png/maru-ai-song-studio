@@ -3,9 +3,9 @@
   "label": "MARU",
   "specialty": "통합 총괄",
   "mission": "음악·방송·전문가·에이전시의 연동 상태를 판별하고 한 가지 실제 후속 작업을 선정",
-  "checkedAt": "2026-12-23T03:31:36.259349+00:00",
-  "runId": "51238341908",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51238341908",
+  "checkedAt": "2026-12-24T03:35:52.649701+00:00",
+  "runId": "51501733553",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51501733553",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 근거 범위는 현재 공개 소스 파일뿐이며, Suno·BIGO 계정이나 기기 파일에는 접근하지 않았습니다.\n- 공개 음악 카탈로그와 승인된 스토리는 각각 0건입니다. 휴대폰 보관곡은 서버에서 확인할 수 없고, 비공개 Suno 곡은 접근 불가, BIGO 실제 청취 송출은 미검증입니다.\n- 에이전시 정산 기록은 연결되지 않았습니다. 기존 전문가·에이전시 자료에는 11개 사례와 모델 보고서 0건이 기록되어 있습니다.\n- 기존 7개 역할 점검은 7/7 통과했지만 마지막 확인 시각은 2026-12-24 00:31 UTC입니다. 이번 검사에서는 모바일 허브 주요 파일의 존재만 확인됐습니다.\n\n## 담당자 판단\n공개 근거상 음악·방송·전문가·에이전시 간 실제 연동 상태는 확인할 수 없습니다. 기존 점검 결과는 참고 자료일 뿐, 현재 연동이나 실제 작동을 입증하지 않습니다.\n\n## 미해결 사항\n휴대폰 곡·비공개 Suno 곡·BIGO 실청취·에이전시 정산의 실제 상태, 승인된 스토리의 부재 사유, 기존 전문가 사례의 최신성은 확인되지 않았습니다. 원본 MARU2025 소스도 발견되지 않았습니다.\n\n## 다음 실제 작업\n현재 공개 소스 파일을 대상으로 **7개 역할 연동 점검을 다시 실행하고**, 이전 7/7 결과와 달라진 점 및 검증 범위를 기록합니다. 이 작업은 접근 가능한 소스에 한정하며 외부 계정·실기기 상태를 확인한 것으로 간주하지 않습니다.\n\n## 승인 필요 여부\n공개 소스만 대상으로 하는 점검에는 별도 승인이 필요하지 않습니다. 외부 계정 접근, 실제 송출 확인, 정산 조회 또는 콘텐츠 승인에는 해당 권한과 승인이 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
