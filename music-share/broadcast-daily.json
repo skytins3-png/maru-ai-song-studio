@@ -1,137 +1,137 @@
 {
-  "generatedAt": "2026-12-24T11:34:11+00:00",
+  "generatedAt": "2026-12-24T18:49:01+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 3.6,
-      "windKmh": 7.6,
+      "temperatureC": 0.6,
+      "windKmh": 6.1,
       "weatherCode": 2,
-      "observedLocal": "2026-12-24T20:30",
+      "observedLocal": "2026-12-25T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 2.3,
-      "windKmh": 3.4,
+      "temperatureC": -0.7,
+      "windKmh": 4.2,
       "weatherCode": 2,
-      "observedLocal": "2026-12-24T20:30",
+      "observedLocal": "2026-12-25T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 7.4,
-      "windKmh": 4.9,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-24T20:30",
+      "temperatureC": 7.1,
+      "windKmh": 7.3,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-25T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 2.2,
-      "windKmh": 9.2,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-24T20:30",
+      "temperatureC": -0.8,
+      "windKmh": 8.6,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-25T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 5.8,
-      "windKmh": 5.8,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-24T20:30",
+      "temperatureC": 4.4,
+      "windKmh": 4.7,
+      "weatherCode": 51,
+      "observedLocal": "2026-12-25T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T11:29:05+00:00"
+      "publishedAt": "2026-12-24T18:08:52+00:00"
     },
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T11:15:33+00:00"
+      "publishedAt": "2026-12-24T17:33:06+00:00"
     },
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T10:53:36+00:00"
+      "publishedAt": "2026-12-24T17:14:35+00:00"
+    },
+    {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T16:58:08+00:00"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T16:40:54+00:00"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T15:55:15+00:00"
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T15:31:12+00:00"
     },
     {
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T04:50:47+00:00"
+      "publishedAt": "2026-12-24T14:25:11+00:00"
     },
     {
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T04:06:39+00:00"
+      "publishedAt": "2026-12-24T14:22:48+00:00"
     },
     {
       "title": "Peru landslide death toll jumps as rescue efforts continue",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T03:38:18+00:00"
+      "publishedAt": "2026-12-24T13:07:54+00:00"
     },
     {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T03:20:17+00:00"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-23T23:54:02+00:00"
-    },
-    {
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-23T23:00:52+00:00"
+      "publishedAt": "2026-12-24T12:52:12+00:00"
     },
     {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-23T23:00:48+00:00"
-    },
-    {
-      "title": "The complicated politics of Clint Eastwood",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-23T22:56:45+00:00"
-    },
-    {
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-23T22:54:43+00:00"
+      "publishedAt": "2026-12-24T12:46:02+00:00"
     }
   ]
 }
