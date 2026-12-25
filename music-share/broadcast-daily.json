@@ -1,67 +1,95 @@
 {
-  "generatedAt": "2026-12-25T11:35:18+00:00",
+  "generatedAt": "2026-12-25T18:45:20+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": -3.7,
-      "windKmh": 23.1,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-25T20:30",
+      "temperatureC": -9.2,
+      "windKmh": 13.5,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-26T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -8.0,
-      "windKmh": 12.5,
+      "temperatureC": -13.3,
+      "windKmh": 9.9,
       "weatherCode": 0,
-      "observedLocal": "2026-12-25T20:30",
+      "observedLocal": "2026-12-26T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": -0.6,
-      "windKmh": 18.1,
+      "temperatureC": -6.1,
+      "windKmh": 20.4,
       "weatherCode": 0,
-      "observedLocal": "2026-12-25T20:30",
+      "observedLocal": "2026-12-26T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -7.6,
-      "windKmh": 31.1,
+      "temperatureC": -12.6,
+      "windKmh": 27.2,
       "weatherCode": 0,
-      "observedLocal": "2026-12-25T20:30",
+      "observedLocal": "2026-12-26T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": -2.2,
-      "windKmh": 14.6,
+      "temperatureC": -8.3,
+      "windKmh": 14.4,
       "weatherCode": 0,
-      "observedLocal": "2026-12-25T20:30",
+      "observedLocal": "2026-12-26T03:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T17:30:13+00:00"
+    },
+    {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T17:00:53+00:00"
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T16:09:00+00:00"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T14:55:53+00:00"
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T14:01:20+00:00"
+    },
+    {
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-25T09:57:25+00:00"
-    },
-    {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-25T01:21:15+00:00"
+      "publishedAt": "2026-12-25T13:03:48+00:00"
     },
     {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -71,11 +99,25 @@
       "publishedAt": "2026-12-25T00:22:28+00:00"
     },
     {
+      "title": "The Nairobi roundabout home to 50 churches",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-25T00:09:13+00:00"
+    },
+    {
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-24T23:45:25+00:00"
+    },
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T23:14:26+00:00"
     },
     {
       "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -90,48 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-24T20:56:02+00:00"
-    },
-    {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T20:54:43+00:00"
-    },
-    {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T19:53:56+00:00"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T19:30:36+00:00"
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T19:16:27+00:00"
-    },
-    {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T17:33:06+00:00"
-    },
-    {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T16:58:08+00:00"
     }
   ]
 }
