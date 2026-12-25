@@ -1,60 +1,109 @@
 {
-  "generatedAt": "2026-12-24T18:49:01+00:00",
+  "generatedAt": "2026-12-25T00:18:13+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 0.6,
-      "windKmh": 6.1,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-25T03:45",
+      "temperatureC": 1.0,
+      "windKmh": 5.6,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-25T09:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -0.7,
-      "windKmh": 4.2,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-25T03:45",
+      "temperatureC": -1.5,
+      "windKmh": 8.2,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-25T09:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 7.1,
-      "windKmh": 7.3,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-25T03:45",
+      "temperatureC": 5.2,
+      "windKmh": 7.6,
+      "weatherCode": 2,
+      "observedLocal": "2026-12-25T09:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -0.8,
-      "windKmh": 8.6,
-      "weatherCode": 2,
-      "observedLocal": "2026-12-25T03:45",
+      "temperatureC": -0.4,
+      "windKmh": 20.1,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-25T09:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 4.4,
-      "windKmh": 4.7,
-      "weatherCode": 51,
-      "observedLocal": "2026-12-25T03:45",
+      "temperatureC": 3.2,
+      "windKmh": 6.1,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-25T09:15",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T23:45:25+00:00"
+    },
+    {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T23:14:29+00:00"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-24T18:08:52+00:00"
+      "publishedAt": "2026-12-24T22:55:49+00:00"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T20:54:43+00:00"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T19:53:56+00:00"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T19:30:36+00:00"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-24T19:16:27+00:00"
     },
     {
       "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
@@ -83,55 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-24T16:40:54+00:00"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T15:55:15+00:00"
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T15:31:12+00:00"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T14:22:48+00:00"
-    },
-    {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T13:07:54+00:00"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T12:52:12+00:00"
-    },
-    {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-24T12:46:02+00:00"
     }
   ]
 }
