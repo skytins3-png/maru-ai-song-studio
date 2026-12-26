@@ -3,9 +3,9 @@
   "label": "NURI",
   "specialty": "모바일 배포·복구",
   "mission": "Android APK와 PWA 배포, 홈 설치, 구버전 원본과의 차이를 검토",
-  "checkedAt": "2026-12-25T03:18:30.525252+00:00",
-  "runId": "51715850677",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51715850677",
+  "checkedAt": "2026-12-26T03:15:23.403236+00:00",
+  "runId": "51889029141",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51889029141",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n- 공개 소스 기준으로 `mobile-hub/index.html`, `mobile-hub/legacy.html` 및 모바일·음악 관련 파일과 브라우저 테스트 파일이 존재합니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록되어 있으나, 이는 2026-12-26 00:16 UTC 점검 결과입니다.\n- 공개 카탈로그와 승인된 스토리는 각각 0건입니다.\n- MARU V5.13/V5.14 원본은 확보되지 않았습니다. 서버에서 휴대폰 라이브러리와 비공개 Suno 곡에 접근할 수 없고, BIGO 실제 청취 송출은 검증되지 않았으며, 정산 기록은 연결되지 않았습니다.\n\n## 담당자 판단\n현재 근거만으로 Android APK 배포, PWA 홈 화면 설치, 실기기 동작 또는 구버전 대비 차이를 확인할 수 없습니다. 관련 소스와 테스트 파일이 있다는 사실은 배포나 테스트 성공의 증거가 아닙니다. 원본 코드가 없어 2025년 MARU와의 비교도 불가합니다.\n\n## 미해결 사항\nAPK 빌드·배포 상태, PWA 설치 가능 여부, 모바일 브라우저 및 Android 실기기 동작, 구버전과의 변경 내역이 확인되지 않았습니다. 개인 계정의 음악·청취 데이터와 실제 정산도 검증할 수 없습니다.\n\n## 다음 실제 작업\n1. MARU V5.13/V5.14 원본을 확보해 현재 모바일 소스와 비교합니다.\n2. APK 빌드 및 PWA 구성·배포 산출물을 확인하고, 브라우저 테스트를 실행합니다.\n3. 승인된 테스트 기기에서 설치·실행·복구 흐름을 검증합니다. 계정 기반 음악, 송출, 정산은 별도 권한과 독립된 근거를 갖춰 확인합니다.\n\n## 승인 필요 여부\n공개 소스 검토와 테스트 계획에는 추가 승인 여부가 제시되지 않았습니다. 실제 배포·게시 또는 계정·기기 접근을 진행하기 전에는 해당 권한과 담당자 승인을 확인해야 합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

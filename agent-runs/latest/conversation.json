@@ -3,9 +3,9 @@
   "label": "윤솔",
   "specialty": "방송 진행·대화",
   "mission": "청취자 사연 대본을 원어민 자연어로 검토하되 허가 없는 개인 데이터를 쓰지 않음",
-  "checkedAt": "2026-12-25T03:18:30.525252+00:00",
-  "runId": "51715850677",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51715850677",
+  "checkedAt": "2026-12-26T03:15:23.403236+00:00",
+  "runId": "51889029141",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51889029141",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,11 +27,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "### 확인된 근거\n제공된 공개 검사 JSON에 따르면 `music-share/stories.html`과 `music-share/requests.html` 파일의 존재 확인은 통과했습니다. 공개 카탈로그와 승인된 사연은 각각 0건이며, Suno 비공개 곡·BIGO 실제 청취 송출·정산 기록·Android 실기기 상태는 확인할 수 없습니다.\n\n### 담당자 판단\n파일 존재만으로는 사연 내용이나 원어민 자연스러움을 검토했다고 볼 수 없습니다. 사연이 제공되지 않았으므로 개별 대본에 대한 교정 의견은 낼 수 없습니다. 허가되지 않은 개인 데이터는 검토에 사용하지 않습니다.\n\n### 미해결 사항\n두 파일의 실제 문구와 사연 사용 권한, 개인정보 포함 여부는 확인되지 않았습니다. 기존 7개 역할 점검 결과와 에이전시 집계는 JSON에 기록된 정보일 뿐, 이번에 독립적으로 재검증된 결과가 아닙니다.\n\n### 다음 실제 작업\n승인된 사연의 검토 대상 문구와 사용 범위를 확인한 뒤, 개인정보를 배제하고 방송 진행에 자연스러운 표현·대화 흐름·청취자에게 전달되는 어조를 점검해야 합니다.\n\n### 승인 필요 여부\n실제 사연을 검토하거나 방송에 활용하려면 해당 사연의 사용 권한과 개인정보 처리 범위를 먼저 확인해야 합니다. 현재 자료만으로는 개별 사연 검토나 방송 사용 승인을 판단할 수 없습니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }

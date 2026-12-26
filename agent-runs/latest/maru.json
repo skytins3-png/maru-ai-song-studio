@@ -3,9 +3,9 @@
   "label": "MARU",
   "specialty": "통합 총괄",
   "mission": "음악·방송·전문가·에이전시의 연동 상태를 판별하고 한 가지 실제 후속 작업을 선정",
-  "checkedAt": "2026-12-25T03:18:30.525252+00:00",
-  "runId": "51715850677",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51715850677",
+  "checkedAt": "2026-12-26T03:15:23.403236+00:00",
+  "runId": "51889029141",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51889029141",
   "execution": "evidence_checks_performed",
   "checks": [
     {

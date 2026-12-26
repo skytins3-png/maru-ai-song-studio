@@ -3,9 +3,9 @@
   "label": "TORI",
   "specialty": "보안 감사",
   "mission": "최소 권한·로그인·저작권 및 개인정보 공개 위험을 검토",
-  "checkedAt": "2026-12-25T03:18:30.525252+00:00",
-  "runId": "51715850677",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51715850677",
+  "checkedAt": "2026-12-26T03:15:23.403236+00:00",
+  "runId": "51889029141",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51889029141",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "### 확인된 근거\n- 검토 근거는 현재 공개 소스 파일에 한정되며, Suno·BIGO 계정과 기기 파일시스템에는 접근하지 않았습니다.\n- `mobile-hub/agents.html`, `music-share/stories.html` 등 대상 파일이 존재합니다. 공개 카탈로그와 승인된 스토리는 각각 0건입니다.\n- 기존 7개 역할 감사는 7/7 통과로 기록되어 있으나, 이번 보안 검토의 범위나 로그인·권한 적정성을 입증하는 자료인지는 확인되지 않았습니다.\n- 비공개 Suno 곡, BIGO 실제 청취 송출, 정산 기록은 확인되지 않았습니다.\n\n### 담당자 판단\n- 공개 근거만으로는 최소 권한 설정이나 로그인 보호가 적정하다고 결론 내릴 수 없습니다. 특히 역할별 권한 범위와 인증·세션 처리 근거가 제시되지 않았습니다.\n- 카탈로그·승인 스토리가 비어 있어 현재 공개 대상 콘텐츠가 확인되지는 않지만, 이것만으로 저작권 및 개인정보 공개 위험이 없다고 볼 수는 없습니다.\n- 공개 페이지와 연결된 입력·공유 기능에서 개인정보나 미승인 콘텐츠가 노출되는지는 별도 확인이 필요합니다.\n\n### 미해결 사항\n- 역할별 권한, 로그인·세션 처리 및 접근 통제의 실제 동작.\n- 공개 콘텐츠의 저작권·개인정보 검토 및 게시 승인 절차.\n- Suno 비공개 곡, BIGO 송출, 실제 정산, Android 기기 동작 여부.\n\n### 다음 실제 작업\n- 승인된 범위에서 공개 소스의 권한·인증 처리와 콘텐츠 노출 경로를 점검합니다.\n- 게시 절차와 승인 기록을 확인하고, 실제 콘텐츠는 권리·개인정보 검토가 끝난 뒤에만 공개 여부를 판단합니다.\n- 계정·기기·정산 확인은 해당 시스템에 접근 가능한 담당자가 별도 증거를 확보한 뒤 보고해야 합니다.\n\n### 승인 필요 여부\n- 공개 소스 검토는 제공된 공개 자료 범위에서만 진행할 수 있습니다.\n- Suno·BIGO 계정, 개인 기기, 정산 자료에 접근하거나 실제 송출·게시를 시험하려면 권한 있는 담당자의 명시적 승인이 필요합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
