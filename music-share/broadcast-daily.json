@@ -1,63 +1,112 @@
 {
-  "generatedAt": "2026-12-26T14:56:05+00:00",
+  "generatedAt": "2026-12-26T20:09:53+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": -9.6,
-      "windKmh": 4.2,
+      "temperatureC": -11.2,
+      "windKmh": 3.4,
       "weatherCode": 0,
-      "observedLocal": "2026-12-26T23:45",
+      "observedLocal": "2026-12-27T05:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -10.6,
-      "windKmh": 6.8,
+      "temperatureC": -11.8,
+      "windKmh": 2.9,
       "weatherCode": 0,
-      "observedLocal": "2026-12-26T23:45",
+      "observedLocal": "2026-12-27T05:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": -6.9,
-      "windKmh": 7.0,
+      "temperatureC": -7.2,
+      "windKmh": 6.9,
       "weatherCode": 0,
-      "observedLocal": "2026-12-26T23:45",
+      "observedLocal": "2026-12-27T05:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -10.3,
-      "windKmh": 15.9,
+      "temperatureC": -11.9,
+      "windKmh": 8.5,
       "weatherCode": 0,
-      "observedLocal": "2026-12-26T23:45",
+      "observedLocal": "2026-12-27T05:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": -8.3,
-      "windKmh": 6.4,
+      "temperatureC": -9.1,
+      "windKmh": 6.8,
       "weatherCode": 0,
-      "observedLocal": "2026-12-26T23:45",
+      "observedLocal": "2026-12-27T05:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T19:03:59+00:00"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T17:10:46+00:00"
+    },
+    {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-26T13:50:26+00:00"
+      "publishedAt": "2026-12-26T16:48:08+00:00"
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T15:19:58+00:00"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T15:12:08+00:00"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
@@ -69,13 +118,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-26T12:10:29+00:00"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T08:34:20+00:00"
     },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -90,48 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-26T05:10:00+00:00"
-    },
-    {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T03:50:18+00:00"
-    },
-    {
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T02:46:24+00:00"
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "Technology",
-      "publishedAt": "2026-12-26T00:15:05+00:00"
-    },
-    {
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T00:02:20+00:00"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-25T21:15:05+00:00"
-    },
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-25T21:01:04+00:00"
     }
   ]
 }
