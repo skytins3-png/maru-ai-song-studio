@@ -1,12 +1,12 @@
 {
-  "caseId": "arranger-20261225",
+  "caseId": "arranger-20261226",
   "agentId": "arranger",
   "agentName": "서율",
   "caseTitle": "편곡·전통악기 근거",
   "mission": "공개된 음원과 편곡 확인 자료의 존재 확인",
-  "checkedAt": "2026-12-25T05:53:04.530682+00:00",
-  "runId": "51735077249",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51735077249",
+  "checkedAt": "2026-12-26T05:45:19.400898+00:00",
+  "runId": "51904745803",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/51904745803",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [
