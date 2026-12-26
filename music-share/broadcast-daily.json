@@ -1,74 +1,109 @@
 {
-  "generatedAt": "2026-12-26T20:09:53+00:00",
+  "generatedAt": "2026-12-26T23:42:13+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
       "temperatureC": -11.2,
-      "windKmh": 3.4,
+      "windKmh": 4.7,
       "weatherCode": 0,
-      "observedLocal": "2026-12-27T05:00",
+      "observedLocal": "2026-12-27T08:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -11.8,
-      "windKmh": 2.9,
+      "temperatureC": -11.6,
+      "windKmh": 4.4,
       "weatherCode": 0,
-      "observedLocal": "2026-12-27T05:00",
+      "observedLocal": "2026-12-27T08:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": -7.2,
-      "windKmh": 6.9,
+      "temperatureC": -7.3,
+      "windKmh": 12.7,
       "weatherCode": 0,
-      "observedLocal": "2026-12-27T05:00",
+      "observedLocal": "2026-12-27T08:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -11.9,
-      "windKmh": 8.5,
+      "temperatureC": -12.3,
+      "windKmh": 12.2,
       "weatherCode": 0,
-      "observedLocal": "2026-12-27T05:00",
+      "observedLocal": "2026-12-27T08:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": -9.1,
-      "windKmh": 6.8,
+      "temperatureC": -9.2,
+      "windKmh": 8.0,
       "weatherCode": 0,
-      "observedLocal": "2026-12-27T05:00",
+      "observedLocal": "2026-12-27T08:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-26T19:03:59+00:00"
+      "publishedAt": "2026-12-26T23:19:31+00:00"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T23:06:43+00:00"
+    },
+    {
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T23:05:52+00:00"
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-26T18:27:47+00:00"
+      "publishedAt": "2026-12-26T23:03:13+00:00"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T21:38:10+00:00"
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-26T18:18:43+00:00"
+      "publishedAt": "2026-12-26T20:45:16+00:00"
+    },
+    {
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T20:33:37+00:00"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-26T19:03:59+00:00"
     },
     {
       "title": "Why are tensions high between the US and Cuba right now?",
@@ -97,41 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-26T15:19:58+00:00"
-    },
-    {
-      "title": "US storm continues to disrupt holiday travel",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T15:12:08+00:00"
-    },
-    {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T13:05:14+00:00"
-    },
-    {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T12:10:29+00:00"
-    },
-    {
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T07:05:51+00:00"
-    },
-    {
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-26T05:10:00+00:00"
     }
   ]
 }
