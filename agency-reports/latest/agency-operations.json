@@ -1,12 +1,12 @@
 {
-  "caseId": "agency-operations-20261227",
+  "caseId": "agency-operations-20261228",
   "agentId": "agency-operations",
   "agentName": "MARU 에이전시 운영",
   "caseTitle": "에이전시 접수·정산 확인",
   "mission": "공개 접수/사연 상태와 정산 증빙 유무를 분리 확인",
-  "checkedAt": "2026-12-27T05:36:52.435128+00:00",
-  "runId": "52063709553",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52063709553",
+  "checkedAt": "2026-12-28T06:14:40.025353+00:00",
+  "runId": "52237751420",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52237751420",
   "automationType": "repository_evidence_audit",
   "reportStatus": "blocked_missing_evidence",
   "checks": [
