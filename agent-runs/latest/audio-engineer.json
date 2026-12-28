@@ -3,9 +3,9 @@
   "label": "하람",
   "specialty": "음향·송출",
   "mission": "실청취 증거와 오디오 음질 검사 결과를 구분",
-  "checkedAt": "2026-12-27T02:44:14.850578+00:00",
-  "runId": "52046085242",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52046085242",
+  "checkedAt": "2026-12-28T03:06:50.230900+00:00",
+  "runId": "52214320192",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52214320192",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,13 +32,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 소스 기준 검사이며 Suno·BIGO 계정이나 기기 파일시스템에는 접근하지 않았습니다.\n- `vocal-studio/radio-show.html`, `tests/maru_suno_mobile_browser.mjs` 파일의 존재가 확인됐습니다.\n- 기존 7개 역할 감사는 7/7 통과했지만, 이는 BIGO 시청자의 실청취를 입증하지 않습니다. 이번 검사에서도 실청취 증거는 확인되지 않았고, 내부 오디오 재생은 외부 송출 성공의 증거가 아닙니다.\n- 공개 카탈로그 0건, 승인된 스토리 0건입니다. Suno 비공개 곡·휴대폰 라이브러리·정산 기록은 접근 불가이며, 원본 MARU2025 소스는 발견되지 않았습니다.\n\n## 담당자 판단\n- 현재 근거로는 실제 청취·송출 성공이나 특정 곡의 음질을 확인할 수 없습니다. 파일과 테스트의 존재는 실제 재생 또는 청취 검증과 별개입니다.\n- 제공된 자료에는 오디오 음질 검사 결과도 없습니다. 따라서 음질에 대한 합격·불합격 판단은 보류합니다.\n\n## 미해결 사항\n- BIGO 외부 청취자의 실제 수신·청취 여부와 송출 상태.\n- 대상 오디오의 음질 검사 결과 및 Suno 비공개 곡 접근 여부.\n- 실제 정산 내역과 Android 실기기 동작 여부.\n\n## 다음 실제 작업\n- 권한을 갖춘 담당자가 BIGO에서 외부 청취를 직접 확인하고, 송출 로그 등 검증 가능한 증거를 기록해야 합니다.\n- 접근 가능한 대상 오디오를 정한 뒤 음질 검사를 수행하고 결과를 보존해야 합니다.\n- 정산 확인과 Android 실기기 테스트는 해당 시스템·기기를 이용해 별도로 진행해야 합니다.\n\n## 승인 필요 여부\n- 이 공개 근거만으로는 추가 승인 없이 판단 가능한 범위가 파일 존재와 제공된 검사 결과에 한정됩니다.\n- BIGO·Suno 계정 접근, 정산 자료 확인, 실기기 테스트에는 적절한 권한과 접근 승인이 필요합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
