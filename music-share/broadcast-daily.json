@@ -1,60 +1,109 @@
 {
-  "generatedAt": "2026-12-28T06:45:31+00:00",
+  "generatedAt": "2026-12-28T19:07:46+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 1.8,
-      "windKmh": 7.8,
-      "weatherCode": 3,
-      "observedLocal": "2026-12-28T15:45",
+      "temperatureC": -3.7,
+      "windKmh": 6.7,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-29T04:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": 3.0,
-      "windKmh": 7.6,
+      "temperatureC": -4.6,
+      "windKmh": 3.3,
       "weatherCode": 0,
-      "observedLocal": "2026-12-28T15:45",
+      "observedLocal": "2026-12-29T04:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 7.3,
-      "windKmh": 10.1,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-28T15:45",
+      "temperatureC": 0.5,
+      "windKmh": 6.4,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-29T04:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": 2.5,
-      "windKmh": 11.2,
-      "weatherCode": 1,
-      "observedLocal": "2026-12-28T15:45",
+      "temperatureC": -5.3,
+      "windKmh": 8.4,
+      "weatherCode": 0,
+      "observedLocal": "2026-12-29T04:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 6.9,
-      "windKmh": 10.1,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-28T15:45",
+      "temperatureC": -0.1,
+      "windKmh": 4.4,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-29T04:00",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T16:36:02+00:00"
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T14:47:15+00:00"
+    },
+    {
+      "title": "Why has the US launched an attack on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T14:19:07+00:00"
+    },
+    {
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T12:07:00+00:00"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T10:58:53+00:00"
+    },
+    {
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T09:35:35+00:00"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-28T04:52:41+00:00"
+      "publishedAt": "2026-12-28T08:29:23+00:00"
+    },
+    {
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-28T07:15:27+00:00"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -83,55 +132,6 @@
       "source": "BBC News",
       "category": "Technology",
       "publishedAt": "2026-12-28T00:20:31+00:00"
-    },
-    {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T23:05:52+00:00"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T22:37:54+00:00"
-    },
-    {
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T19:07:14+00:00"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T17:51:10+00:00"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T16:40:24+00:00"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-27T13:34:38+00:00"
     }
   ]
 }
