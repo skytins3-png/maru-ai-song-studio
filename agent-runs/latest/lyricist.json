@@ -3,9 +3,9 @@
   "label": "채린",
   "specialty": "작사",
   "mission": "공개된 가사 및 제작 내역을 근거로 언어별 검토 계획 작성",
-  "checkedAt": "2026-12-28T03:06:50.230900+00:00",
-  "runId": "52214320192",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52214320192",
+  "checkedAt": "2026-12-29T04:48:32.198158+00:00",
+  "runId": "52451456831",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52451456831",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 공개 카탈로그와 승인된 스토리는 각각 0건입니다.\n- `music-share/requests.html`, `music-share/stories.html` 파일은 존재하지만, 제공된 근거에는 가사나 제작 내역의 내용이 없습니다.\n- 기존 7개 역할 점검은 7/7 통과로 기록되어 있으나, 언어별 가사 검토 결과를 의미하지는 않습니다.\n- Suno 비공개 곡, BIGO 실제 청취 송출, 정산 기록, Android 실기기 및 원본 MARU 2025 자료는 확인되지 않았습니다.\n\n## 담당자 판단\n현재 근거만으로는 검토할 가사나 대상 언어를 특정하거나 언어별 품질을 판단할 수 없습니다. 기존 제작 사례 11건이라는 기록도 세부 내용이 없어 작사 근거로 활용할 수 없습니다.\n\n## 미해결 사항\n공개·승인된 가사와 제작 내역의 실제 내용, 언어 목록, 번역·현지화 여부 및 검토 범위가 확인되지 않았습니다. 권리 상태나 외부 서비스에서의 실행 결과도 이 자료만으로는 판단할 수 없습니다.\n\n## 다음 실제 작업\n검토 가능한 공개 가사와 승인된 제작 내역을 확보한 뒤, 언어별로 원문·번역 여부를 분류하고 의미, 자연스러움, 운율 및 문화적 적합성을 검토합니다. 근거가 없는 언어는 검토 완료로 표시하지 않습니다.\n\n## 승인 필요 여부\n검토 계획 작성에는 별도 승인이 필요하다는 근거가 없습니다. 실제 가사 사용·공개 또는 외부 서비스 작업에 필요한 권한과 승인은 확인되지 않았으므로, 해당 단계 전에 확인해야 합니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }

@@ -3,9 +3,9 @@
   "label": "태경",
   "specialty": "장애 대응",
   "mission": "실제 오류 로그가 있을 때만 장애 대응 기록 제시",
-  "checkedAt": "2026-12-28T03:06:50.230900+00:00",
-  "runId": "52214320192",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52214320192",
+  "checkedAt": "2026-12-29T04:48:32.198158+00:00",
+  "runId": "52451456831",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52451456831",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -32,11 +32,13 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 4,
   "model": {
-    "status": "not_scheduled_quota",
+    "status": "model_report_generated",
     "model": "github-copilot-cli",
-    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
+    "provider": "github-copilot",
+    "report": "## 확인된 근거\n공개 검사 자료에는 현재 공개 소스 파일만 확인되며, Suno·BIGO 계정, 사용자 기기 파일시스템 및 정산 기록에는 접근하지 않았습니다. 공개 카탈로그와 승인된 스토리는 각각 0건입니다. 기존 7개 역할 감사는 7/7 통과했고, 기존 전문 에이전시 자료에는 11개 사례와 모델 보고서 0건이 기록돼 있습니다. 사용자 기기에서 오류를 재현하는 검사는 원격 로그 접근 권한이 없어 실패했습니다.\n\n## 담당자 판단\n실제 오류 로그가 제공되지 않았으므로 장애 발생이나 원인을 확인할 근거가 없습니다. 검사 실패는 로그 접근 불가를 뜻하며, 앱 오류가 발생했다는 증거로 볼 수 없습니다.\n\n## 미해결 사항\n사용자 기기의 현재 앱 로그와 오류 재현 여부는 확인되지 않았습니다. 비공개 Suno 곡, BIGO 실제 청취 송출, 실제 정산, Android 실기기 동작도 검증되지 않았습니다.\n\n## 다음 실제 작업\n사용자가 발생 시각, 기기·앱 버전, 재현 절차와 함께 오류 로그를 제공하면 이를 바탕으로 장애 여부와 원인을 분석해야 합니다. 필요한 경우 담당자가 승인된 접근 경로로 로그와 재현 결과를 수집해야 합니다.\n\n## 승인 필요 여부\n현재 공개 자료만 정리하는 데 추가 승인은 필요하지 않습니다. 사용자 기기 로그나 계정·정산 자료에 접근하려면 적절한 권한과 승인이 필요합니다."
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false
+  "voiceModelReady": false,
+  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
 }
