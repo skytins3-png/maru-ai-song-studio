@@ -1,60 +1,88 @@
 {
-  "generatedAt": "2026-12-29T02:59:48+00:00",
+  "generatedAt": "2026-12-29T12:38:51+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": 0.2,
-      "windKmh": 4.7,
-      "weatherCode": 0,
-      "observedLocal": "2026-12-29T11:45",
+      "temperatureC": -2.3,
+      "windKmh": 7.2,
+      "weatherCode": 1,
+      "observedLocal": "2026-12-29T21:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -0.7,
-      "windKmh": 2.6,
+      "temperatureC": -1.0,
+      "windKmh": 1.5,
       "weatherCode": 0,
-      "observedLocal": "2026-12-29T11:45",
+      "observedLocal": "2026-12-29T21:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": 2.9,
-      "windKmh": 11.8,
+      "temperatureC": 0.3,
+      "windKmh": 6.1,
       "weatherCode": 0,
-      "observedLocal": "2026-12-29T11:45",
+      "observedLocal": "2026-12-29T21:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -0.1,
-      "windKmh": 5.3,
+      "temperatureC": -0.4,
+      "windKmh": 6.6,
       "weatherCode": 0,
-      "observedLocal": "2026-12-29T11:45",
+      "observedLocal": "2026-12-29T21:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": 1.6,
-      "windKmh": 11.8,
+      "temperatureC": -0.8,
+      "windKmh": 5.5,
       "weatherCode": 0,
-      "observedLocal": "2026-12-29T11:45",
+      "observedLocal": "2026-12-29T21:30",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
     {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T11:22:35+00:00"
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T11:19:52+00:00"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T09:13:04+00:00"
+    },
+    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-29T02:58:07+00:00"
+      "publishedAt": "2026-12-29T05:18:53+00:00"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T02:49:28+00:00"
     },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -62,6 +90,20 @@
       "source": "BBC News",
       "category": "Technology",
       "publishedAt": "2026-12-29T01:44:59+00:00"
+    },
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T01:41:10+00:00"
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2026-12-29T01:01:47+00:00"
     },
     {
       "title": "How Canada is turning its cultural hits into a soft power play",
@@ -78,60 +120,18 @@
       "publishedAt": "2026-12-29T00:02:30+00:00"
     },
     {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-28T14:47:15+00:00"
+      "publishedAt": "2026-12-28T20:03:17+00:00"
     },
     {
-      "title": "Why has the US launched an attack on Cuba?",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-28T14:19:07+00:00"
-    },
-    {
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T12:07:00+00:00"
-    },
-    {
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T09:35:35+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T07:15:27+00:00"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T03:37:58+00:00"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-28T03:10:33+00:00"
+      "publishedAt": "2026-12-28T19:00:14+00:00"
     }
   ]
 }
