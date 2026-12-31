@@ -3,9 +3,9 @@
   "label": "LEO",
   "specialty": "코드·품질",
   "mission": "현재 GitHub 자동 시험의 성공과 실제 휴대폰 작동을 구별하고 확인할 테스트를 제안",
-  "checkedAt": "2026-12-30T03:39:13.990288+00:00",
-  "runId": "52672647158",
-  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52672647158",
+  "checkedAt": "2026-12-31T03:47:53.661089+00:00",
+  "runId": "52896428717",
+  "runUrl": "https://github.com/skytins3-png/maru-ai-song-studio/actions/runs/52896428717",
   "execution": "evidence_checks_performed",
   "checks": [
     {
@@ -27,13 +27,11 @@
   "sourceCheckPassed": 3,
   "sourceCheckCount": 3,
   "model": {
-    "status": "model_report_generated",
+    "status": "not_scheduled_quota",
     "model": "github-copilot-cli",
-    "provider": "github-copilot",
-    "report": "## 확인된 근거\n- 근거 범위는 현재 공개 소스 파일뿐이며, Suno·BIGO 계정이나 휴대폰 파일에는 접근하지 않았습니다.\n- 자동 시험 대상 파일 두 개가 존재합니다. JSON에는 이 시험들의 **실행 결과**가 없습니다.\n- 기존 7개 역할 감사는 7/7 통과로 기록되어 있으나, 확인 시각은 2026-12-30 01:24 UTC입니다. 전문가 대행 기록은 11개 사례, 모델 보고 0건입니다.\n- 공개 카탈로그와 승인된 스토리는 각각 0건입니다. 휴대폰 라이브러리 곡은 서버에서 접근 불가, Suno 비공개 곡은 접근 불가, BIGO 실제 청취자 오디오는 미검증, 정산 기록은 미연결, 원본 MARU2025 소스는 미발견으로 기록되어 있습니다.\n\n## 담당자 판단\n자동 시험 파일의 존재나 기존 감사 통과만으로는 현재 자동 시험 성공 여부도, 실제 Android 휴대폰에서의 동작도 확인할 수 없습니다. 둘을 구별하려면 자동 시험 결과와 실기기 관찰 결과를 별도 기록하고 대조해야 합니다.\n\n## 미해결 사항\n- 두 브라우저 시험의 실행 여부·결과 및 검증 범위\n- 실제 Android 기기에서의 화면 표시, 터치·탐색, 오디오 재생 등 동작\n- Suno 비공개 곡 접근, BIGO 청취자 송출, 실제 정산 여부\n- 저작권·콘텐츠 사용 권한과 승인된 스토리의 존재 여부\n\n## 다음 실제 작업\n1. 자동 시험 두 개를 실행해 명령, 환경, 결과, 실패 로그를 보존합니다.\n2. 지원 대상 Android 기기에서 동일한 핵심 흐름을 직접 수행하고, 기기·OS 버전·재현 단계·관찰 결과를 기록합니다. 자동 시험 결과와 실기기 결과는 별도 항목으로 보고합니다.\n3. 필요하면 승인된 테스트 계정과 테스트 콘텐츠로 계정 연동·오디오 재생을 확인하고, BIGO 청취 송출 및 정산은 별도 증빙이 확보될 때까지 미검증으로 둡니다.\n\n## 승인 필요 여부\n실기기 사용, 계정 접근, 실제 청취자 대상 송출 또는 정산 확인에는 적절한 기기·계정 권한과 담당자 승인이 필요합니다. 현재 근거만으로 이 승인이 있거나 해당 작업이 수행됐다고 볼 수 없습니다."
+    "reason": "이 실행의 모델 호출 상한 3건; 순환 일정에 따라 차례대로 실행"
   },
   "realWorldExternalAction": "none",
   "broadcastVerified": false,
-  "voiceModelReady": false,
-  "signoff": "AI 모델 실행 성공은 model.status=model_report_generated일 때만 표시"
+  "voiceModelReady": false
 }
