@@ -1,54 +1,117 @@
 {
-  "generatedAt": "2027-01-01T01:25:28+00:00",
+  "generatedAt": "2027-01-01T12:52:48+00:00",
   "timezone": "Asia/Seoul",
   "weather": {
     "Daejeon": {
       "city": "Daejeon",
-      "temperatureC": -6.7,
-      "windKmh": 24.3,
-      "weatherCode": 0,
-      "observedLocal": "2027-01-01T10:15",
+      "temperatureC": -6.2,
+      "windKmh": 5.2,
+      "weatherCode": 2,
+      "observedLocal": "2027-01-01T21:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Seoul": {
       "city": "Seoul",
-      "temperatureC": -11.2,
-      "windKmh": 10.4,
-      "weatherCode": 0,
-      "observedLocal": "2027-01-01T10:15",
+      "temperatureC": -7.4,
+      "windKmh": 2.4,
+      "weatherCode": 2,
+      "observedLocal": "2027-01-01T21:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Busan": {
       "city": "Busan",
-      "temperatureC": -5.9,
-      "windKmh": 21.1,
+      "temperatureC": -4.8,
+      "windKmh": 10.3,
       "weatherCode": 0,
-      "observedLocal": "2027-01-01T10:15",
+      "observedLocal": "2027-01-01T21:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Incheon": {
       "city": "Incheon",
-      "temperatureC": -10.0,
-      "windKmh": 27.1,
-      "weatherCode": 0,
-      "observedLocal": "2027-01-01T10:15",
+      "temperatureC": -6.6,
+      "windKmh": 9.1,
+      "weatherCode": 2,
+      "observedLocal": "2027-01-01T21:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     },
     "Daegu": {
       "city": "Daegu",
-      "temperatureC": -7.8,
-      "windKmh": 17.9,
+      "temperatureC": -6.1,
+      "windKmh": 9.1,
       "weatherCode": 0,
-      "observedLocal": "2027-01-01T10:15",
+      "observedLocal": "2027-01-01T21:45",
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
   },
   "news": [
+    {
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T12:16:53+00:00"
+    },
+    {
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T11:53:42+00:00"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T11:47:07+00:00"
+    },
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T10:41:37+00:00"
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T06:13:43+00:00"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T02:52:11+00:00"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "publishedAt": "2027-01-01T02:43:08+00:00"
+    },
     {
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
@@ -57,11 +120,11 @@
       "publishedAt": "2027-01-01T01:08:55+00:00"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "publishedAt": "2026-12-31T23:49:15+00:00"
+      "publishedAt": "2027-01-01T00:38:44+00:00"
     },
     {
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
@@ -69,69 +132,6 @@
       "source": "BBC News",
       "category": "World",
       "publishedAt": "2026-12-31T22:01:34+00:00"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T21:46:27+00:00"
-    },
-    {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T21:12:28+00:00"
-    },
-    {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T21:09:02+00:00"
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T20:15:31+00:00"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T18:59:27+00:00"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T17:53:40+00:00"
-    },
-    {
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T17:51:20+00:00"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T17:09:13+00:00"
-    },
-    {
-      "title": "Why has the US banned Chinese cars?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "publishedAt": "2026-12-31T15:16:36+00:00"
     }
   ]
 }
